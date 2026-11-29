@@ -3232,16 +3232,28 @@ textarea.input-tech { resize: vertical; min-height: 100px; }
     }
 }
 
-/* Ajuste compacto para celulares estrechos (< 430px) para mantener los 2 badges en la misma fila */
-@media (max-width: 430px) {
+/* Ajuste compacto para celulares estrechos (< 480px) para mantener los 2 badges en la misma fila */
+@media (max-width: 480px) {
+    .page-hero-bilingue .d-flex.flex-wrap {
+        flex-wrap: nowrap !important;
+        justify-content: center !important;
+        gap: 6px !important;
+    }
+
     .page-hero-bilingue .lang-badge {
-        padding: 6px 10px !important;
-        font-size: 0.78rem !important;
+        display: inline-flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        width: auto !important;
+        flex: 0 1 auto !important;
+        padding: 6px 8px !important;
+        font-size: 0.72rem !important;
+        white-space: nowrap !important;
     }
 
     .page-hero-bilingue .lang-badge .lang-tag {
-        padding: 2px 6px !important;
-        font-size: 0.7rem !important;
+        padding: 2px 5px !important;
+        font-size: 0.65rem !important;
         margin-right: 4px !important;
     }
 }
