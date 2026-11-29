@@ -3201,3 +3201,18 @@ textarea.input-tech { resize: vertical; min-height: 100px; }
     }
 }
 
+/* Centrado de badges y botones del Hero en dispositivos móviles */
+@media (max-width: 991.98px) {
+    .page-hero-bilingue .d-flex.flex-wrap.align-items-center.mt-4 {
+        justify-content: center !important;
+        gap: 10px;
+    }
+
+    /* Opcional: evita que los márgenes laterales de Bootstrap desvíen el centrado */
+    .page-hero-bilingue .lang-badge,
+    .page-hero-bilingue .btn-hero-whatsapp,
+    .page-hero-bilingue .btn-inner {
+        margin-right: 0 !important;
+        margin-left: 0 !important;
+    }
+}
