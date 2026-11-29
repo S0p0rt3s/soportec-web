@@ -308,25 +308,82 @@
 <!-- ============================================================
      HERO
 ============================================================ -->
-<section class="page-hero">
+<section class="page-hero page-hero-bilingue">
     <div class="container">
-        <!-- CÓDIGO NUEVO -->
-<a href="index.html#services" class="btn-back-services mb-4">
-    <i class="fa fa-arrow-left mr-2"></i> Volver a Servicios
-</a>
-        <nav aria-label="breadcrumb">
-            <ol class="breadcrumb breadcrumb-tech">
-                <li class="breadcrumb-item"><a href="index.html">Inicio</a></li>
-                <li class="breadcrumb-item"><a href="index.html#services">Servicios</a></li>
-                <li class="breadcrumb-item active">Visitas Técnicas</li>
-            </ol>
-        </nav>
-        <img src="Imagenes/images/person-raised-hand.svg" class="page-icon" alt="Visitas Técnicas">
-        <h1 class="page-title">Visitas <span>Técnicas</span></h1>
-        <p class="page-subtitle">
-            Mantenimiento físico y diagnóstico in situ. Desde la reparación de estaciones de trabajo
-            hasta la revisión de tu cuarto de servidores, estamos ahí cuando más nos necesitas.
-        </p>
+        <!-- Fila superior: Volver + Breadcrumb -->
+        <div class="d-flex flex-wrap justify-content-between align-items-center mb-4">
+            <a href="index.html#services" class="btn-back-services mb-2 mb-md-0">
+                <i class="fa fa-arrow-left mr-2"></i> Volver a Servicios
+            </a>
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb breadcrumb-tech mb-0">
+                    <li class="breadcrumb-item"><a href="index.html">Inicio</a></li>
+                    <li class="breadcrumb-item"><a href="index.html#services">Servicios</a></li>
+                    <li class="breadcrumb-item active">Visitas Técnicas</li>
+                </ol>
+            </nav>
+        </div>
+
+        <!-- Contenido principal en 2 columnas -->
+        <div class="row align-items-center">
+            <!-- Columna izquierda: Título, descripción, modalidades y WhatsApp -->
+            <div class="col-lg-7 mb-5 mb-lg-0">
+                <img src="Imagenes/images/person-raised-hand.svg" class="page-icon mb-3" alt="Visitas Técnicas">
+
+                <h1 class="page-title">Visitas <span>Técnicas</span></h1>
+                <p class="page-subtitle">
+                    Mantenimiento físico y diagnóstico in situ. Desde la reparación de estaciones de trabajo
+                    hasta la revisión de tu cuarto de servidores, estamos ahí cuando más nos necesitas.
+                </p>
+
+                <!-- Badges de modalidades de atención -->
+                <div class="d-flex flex-wrap align-items-center mt-4">
+                    <span class="lang-badge mr-2 mb-2">
+                        <span class="lang-tag">IN SITU</span> Diagnóstico y Reparación
+                    </span>
+                    <span class="lang-badge mr-2 mb-2">
+                        <span class="lang-tag">RACK</span> Servidores y Redes
+                    </span>
+                    <span class="lang-badge mb-2">
+                        <span class="lang-tag">24/7</span> Emergencias TI
+                    </span>
+                </div>
+
+                <!-- Botón directo a WhatsApp -->
+                <div class="d-flex flex-wrap align-items-center mt-4">
+                    <a href="https://wa.me/51974985007?text=Hola%20SOportec,%20deseo%20programar%20una%20Visita%20T%C3%A9cnica%20presencial"
+                       target="_blank" rel="noopener" class="btn-hero-whatsapp mb-2">
+                        <i class="fa fa-whatsapp mr-2"></i> Agendar por WhatsApp
+                    </a>
+                </div>
+            </div>
+
+            <!-- Columna derecha: Imagen y Métricas -->
+            <div class="col-lg-5 text-center">
+                <div class="hero-image-wrapper mb-4">
+                    <img src="Imagenes/images/visitas-tecnicas.jpg.jfif"
+                         class="img-fluid bilingue-hero-img"
+                         alt="Visitas Técnicas Presenciales — SOportec">
+                </div>
+
+                <div class="quick-stats-badge p-3 rounded-lg">
+                    <div class="row no-gutters align-items-center">
+                        <div class="col-4">
+                            <strong class="d-block text-white font-weight-bold" style="font-family:'Orbitron', sans-serif; font-size: 1.1rem;">4h</strong>
+                            <span class="small text-muted" style="font-size: 0.72rem;">Llegada</span>
+                        </div>
+                        <div class="col-4 border-left border-right border-secondary">
+                            <strong class="d-block text-warning font-weight-bold" style="font-family:'Orbitron', sans-serif; font-size: 1.1rem;">95%</strong>
+                            <span class="small text-muted" style="font-size: 0.72rem;">1ra Visita</span>
+                        </div>
+                        <div class="col-4">
+                            <strong class="d-block text-white font-weight-bold" style="font-family:'Orbitron', sans-serif; font-size: 1.1rem;">Lima</strong>
+                            <span class="small text-muted" style="font-size: 0.72rem;">Cobertura</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
     </div>
 </section>
 
@@ -524,8 +581,8 @@
 ============================================================ -->
 <section class="cta-section">
         <div class="container">
-            <h2>¿Tu equipo habla dos idiomas? Nosotros también.</h2>
-            <p>Contáctanos y te mostramos cómo el soporte bilingüe mejora la experiencia de tus usuarios internacionales.</p>
+           <h2>¿Necesitas un técnico especialista en tus instalaciones?</h2>
+            <p>Agenda una visita programada o de emergencia en Lima Metropolitana y mantén tu infraestructura operando al 100%.</p>
             <div class="d-flex flex-wrap justify-content-center align-items-center" style="gap:16px;">
                 <a href="index.html#cotizar" class="btn-inner btn-inner-filled">
                     <i class="fa fa-envelope"></i> VER PLANES Y PRECIOS

@@ -296,25 +296,82 @@
 <!-- ============================================================
      HERO
 ============================================================ -->
-<section class="page-hero">
+<section class="page-hero page-hero-bilingue">
     <div class="container">
-        <!-- CÓDIGO NUEVO -->
-<a href="index.html#services" class="btn-back-services mb-4">
-    <i class="fa fa-arrow-left mr-2"></i> Volver a Servicios
-</a>
-        <nav aria-label="breadcrumb">
-            <ol class="breadcrumb breadcrumb-tech">
-                <li class="breadcrumb-item"><a href="index.html">Inicio</a></li>
-                <li class="breadcrumb-item"><a href="index.html#services">Servicios</a></li>
-                <li class="breadcrumb-item active">Mantenimiento de Servidores</li>
-            </ol>
-        </nav>
-        <img src="Imagenes/images/hdd-rack.svg" class="page-icon" alt="Servidores">
-        <h1 class="page-title">Mantenimiento de <span>Servidores</span></h1>
-        <p class="page-subtitle">
-            Instalación, configuración y monitoreo de equipos. Optimizamos los recursos de tu cuarto
-            de servidores para soportar las operaciones diarias de toda tu empresa sin caídas ni lentitud.
-        </p>
+        <!-- Fila superior: Volver + Breadcrumb -->
+        <div class="d-flex flex-wrap justify-content-between align-items-center mb-4">
+            <a href="index.html#services" class="btn-back-services mb-2 mb-md-0">
+                <i class="fa fa-arrow-left mr-2"></i> Volver a Servicios
+            </a>
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb breadcrumb-tech mb-0">
+                    <li class="breadcrumb-item"><a href="index.html">Inicio</a></li>
+                    <li class="breadcrumb-item"><a href="index.html#services">Servicios</a></li>
+                    <li class="breadcrumb-item active">Mantenimiento de Servidores</li>
+                </ol>
+            </nav>
+        </div>
+
+        <!-- Contenido principal en 2 columnas -->
+        <div class="row align-items-center">
+            <!-- Columna izquierda: Título, descripción, especialidades y WhatsApp -->
+            <div class="col-lg-7 mb-5 mb-lg-0">
+                <img src="Imagenes/images/hdd-rack.svg" class="page-icon mb-3" alt="Servidores">
+
+                <h1 class="page-title">Mantenimiento de <span>Servidores</span></h1>
+                <p class="page-subtitle">
+                    Instalación, configuración y monitoreo de equipos. Optimizamos los recursos de tu cuarto
+                    de servidores para soportar las operaciones diarias de toda tu empresa sin caídas ni lentitud.
+                </p>
+
+                <!-- Badges de especialidades -->
+                <div class="d-flex flex-wrap align-items-center mt-4">
+                    <span class="lang-badge mr-2 mb-2">
+                        <span class="lang-tag">24/7</span> Monitoreo Activo
+                    </span>
+                    <span class="lang-badge mr-2 mb-2">
+                        <span class="lang-tag">VM</span> Virtualización &amp; Cloud
+                    </span>
+                    <span class="lang-badge mb-2">
+                        <span class="lang-tag">BACKUP</span> Respaldo Seguro
+                    </span>
+                </div>
+
+                <!-- Botón directo a WhatsApp -->
+                <div class="d-flex flex-wrap align-items-center mt-4">
+                    <a href="https://wa.me/51974985007?text=Hola%20SOportec,%20deseo%20informaci%C3%B3n%20sobre%20Mantenimiento%20de%20Servidores"
+                       target="_blank" rel="noopener" class="btn-hero-whatsapp mb-2">
+                        <i class="fa fa-whatsapp mr-2"></i> Consultar por WhatsApp
+                    </a>
+                </div>
+            </div>
+
+            <!-- Columna derecha: Imagen y Métricas -->
+            <div class="col-lg-5 text-center">
+                <div class="hero-image-wrapper mb-4">
+                    <img src="Imagenes/images/mante-servidores.jpg.jfif"
+                         class="img-fluid bilingue-hero-img"
+                         alt="Mantenimiento de Servidores — SOportec">
+                </div>
+
+                <div class="quick-stats-badge p-3 rounded-lg">
+                    <div class="row no-gutters align-items-center">
+                        <div class="col-4">
+                            <strong class="d-block text-white font-weight-bold" style="font-family:'Orbitron', sans-serif; font-size: 1.1rem;">99.9%</strong>
+                            <span class="small text-muted" style="font-size: 0.72rem;">Uptime</span>
+                        </div>
+                        <div class="col-4 border-left border-right border-secondary">
+                            <strong class="d-block text-warning font-weight-bold" style="font-family:'Orbitron', sans-serif; font-size: 1.1rem;">24/7</strong>
+                            <span class="small text-muted" style="font-size: 0.72rem;">Monitoreo</span>
+                        </div>
+                        <div class="col-4">
+                            <strong class="d-block text-white font-weight-bold" style="font-family:'Orbitron', sans-serif; font-size: 1.1rem;">&lt;15m</strong>
+                            <span class="small text-muted" style="font-size: 0.72rem;">Respuesta</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
     </div>
 </section>
 

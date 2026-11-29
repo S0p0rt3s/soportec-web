@@ -46,25 +46,86 @@
     </nav>
     </section>
 
-    <!-- HERO -->
-    <section class="page-hero">
+   <!-- HERO -->
+    <section class="page-hero page-hero-bilingue">
         <div class="container">
-            <a href="index.html#services" class="btn-back-services mb-4">
-            <i class="fa fa-arrow-left mr-2"></i> Volver a Servicios
-            </a>
-            <nav aria-label="breadcrumb">
-                <ol class="breadcrumb breadcrumb-tech">
-                    <li class="breadcrumb-item"><a href="index.html">Home</a></li>
-                    <li class="breadcrumb-item"><a href="index.html#services">Servicios</a></li>
-                    <li class="breadcrumb-item active">Soporte Bilingüe</li>
-                </ol>
-            </nav>
-            <img src="Imagenes/images/translate.svg" class="page-icon" alt="Soporte Bilingüe">
-            <h1 class="page-title">Soporte Bilingüe</h1>
-            <p class="page-subtitle">Atención técnica en inglés y español sin costo adicional. Tus usuarios internacionales reciben el mismo nivel de soporte claro, rápido y preciso.</p>
-            <div class="mt-4">
-                <span class="lang-badge"><span class="flag">🇵🇪</span> Español</span>
-                <span class="lang-badge"><span class="flag">🇺🇸</span> English</span>
+            <!-- Fila superior: Volver + Breadcrumb -->
+            <div class="d-flex flex-wrap justify-content-between align-items-center mb-4">
+                <a href="index.html#services" class="btn-back-services mb-2 mb-md-0">
+                    <i class="fa fa-arrow-left mr-2"></i> Volver a Servicios
+                </a>
+                <nav aria-label="breadcrumb">
+                    <ol class="breadcrumb breadcrumb-tech mb-0">
+                        <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                        <li class="breadcrumb-item"><a href="index.html#services">Servicios</a></li>
+                        <li class="breadcrumb-item active">Soporte Bilingüe</li>
+                    </ol>
+                </nav>
+            </div>
+
+            <!-- Contenido principal en 2 columnas (Bootstrap 4) -->
+            <div class="row align-items-center">
+                <!-- Columna izquierda: Título, descripción, idiomas y botones -->
+                <div class="col-lg-7 mb-5 mb-lg-0">
+                    <div class="d-flex align-items-center mb-3">
+                        <img src="Imagenes/images/translate.svg" class="page-icon mb-0 mr-3" alt="Soporte Bilingüe">
+                        <span class="hero-kicker">ATENCIÓN REMOTA Y PRESENCIAL • $0 COSTO EXTRA</span>
+                    </div>
+
+                    <h1 class="page-title">Soporte <span>Bilingüe</span></h1>
+                    <p class="page-subtitle">
+                        Atención técnica en inglés y español sin costo adicional. Tus usuarios internacionales reciben el mismo nivel de soporte claro, rápido y preciso.
+                    </p>
+
+                    <!-- Badges de idiomas optimizados (sin depender de emojis de bandera) -->
+                    <div class="d-flex flex-wrap align-items-center mt-4">
+                        <span class="lang-badge mr-3 mb-2">
+                            <span class="lang-tag">ES</span> Español <small class="ml-1">(Nativo)</small>
+                        </span>
+                        <span class="lang-badge mb-2">
+                            <span class="lang-tag">EN</span> English <small class="ml-1">(IT Fluent)</small>
+                        </span>
+                    </div>
+
+                    <!-- Botones de acción directa usando tus rutas actuales -->
+                    <div class="d-flex flex-wrap align-items-center mt-4">
+                        <a href="index.html#cotizar" class="btn-hero-primary mr-3 mb-2">
+                            <i class="fa fa-headphones mr-2"></i> Solicitar Asistencia
+                        </a>
+                        <a href="https://wa.me/51974985007?text=Hola%20SOportec,%20deseo%20informaci%C3%B3n%20sobre%20Soporte%20Biling%C3%BCe"
+                           target="_blank" rel="noopener" class="btn-hero-whatsapp mb-2">
+                            <i class="fa fa-whatsapp mr-2"></i> Consultar por WhatsApp
+                        </a>
+                    </div>
+                </div>
+
+               <!-- Columna derecha: Imagen y Métricas -->
+                <div class="col-lg-5 text-center">
+                    <!-- Ilustración interactiva con efectos de sombra y hover -->
+                    <div class="hero-image-wrapper mb-4">
+                        <img src="Imagenes/images/soporte-bilingue-hero.jpg.jfif" 
+                             class="img-fluid bilingue-hero-img" 
+                             alt="Soporte Técnico Bilingüe — SOportec">
+                    </div>
+
+                    <!-- Pequeña fila de métricas rápidas (adaptada a tu Bootstrap 4) -->
+                    <div class="quick-stats-badge p-3 rounded-lg">
+                        <div class="row no-gutters align-items-center">
+                            <div class="col-4">
+                                <strong class="d-block text-white font-weight-bold" style="font-family:'Orbitron', sans-serif; font-size: 1.1rem;">24/7</strong>
+                                <span class="small text-muted" style="font-size: 0.72rem;">Disponibilidad</span>
+                            </div>
+                            <div class="col-4 border-left border-right border-secondary">
+                                <strong class="d-block text-warning font-weight-bold" style="font-family:'Orbitron', sans-serif; font-size: 1.1rem;">$0</strong>
+                                <span class="small text-muted" style="font-size: 0.72rem;">Costo Extra</span>
+                            </div>
+                            <div class="col-4">
+                                <strong class="d-block text-white font-weight-bold" style="font-family:'Orbitron', sans-serif; font-size: 1.1rem;">100%</strong>
+                                <span class="small text-muted" style="font-size: 0.72rem;">Certificado</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
     </section>

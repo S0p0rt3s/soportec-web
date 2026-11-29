@@ -3003,3 +3003,201 @@ textarea.input-tech { resize: vertical; min-height: 100px; }
     max-width: 540px;
     filter: drop-shadow(0 4px 16px rgba(0,0,0,0.6));
 }
+
+/* =========================================
+   MEJORAS HERO — SOPORTE BILINGÜE
+   ========================================= */
+.page-hero-bilingue {
+    position: relative;
+    overflow: hidden;
+    padding: 55px 0 65px;
+    background: radial-gradient(circle at 85% 20%, rgba(255, 107, 0, 0.14), transparent 45%),
+                linear-gradient(135deg, #07172e 0%, #0b2242 100%);
+}
+
+.hero-kicker {
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    color: #cbd5e1;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 107, 0, 0.35);
+    padding: 6px 14px;
+    border-radius: 50px;
+}
+
+/* Mejora de contraste para el título Orbitron */
+.page-hero-bilingue .page-title {
+    color: #ffffff;
+    font-weight: 800;
+    text-shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
+}
+
+.page-hero-bilingue .page-title span {
+    color: var(--orange);
+}
+
+.page-hero-bilingue .page-subtitle {
+    color: #d1d9e6;
+    max-width: 600px;
+    line-height: 1.7;
+}
+
+/* Badges de idiomas más nítidos y legibles */
+.page-hero-bilingue .lang-badge {
+    display: inline-flex;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 107, 0, 0.45);
+    color: #ffffff;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: all 0.25s ease;
+}
+
+.page-hero-bilingue .lang-badge:hover {
+    border-color: var(--orange);
+    background: rgba(255, 107, 0, 0.12);
+    transform: translateY(-2px);
+}
+
+.page-hero-bilingue .lang-badge small {
+    color: #94a3b8;
+    font-weight: 400;
+}
+
+.lang-tag {
+    display: inline-block;
+    background: var(--orange);
+    color: #ffffff;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 2px 7px;
+    border-radius: 4px;
+    margin-right: 8px;
+}
+
+/* Botones CTA del Hero */
+.btn-hero-primary {
+    display: inline-flex;
+    align-items: center;
+    background: var(--orange);
+    color: #ffffff !important;
+    font-weight: 700;
+    font-size: 0.9rem;
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none !important;
+    box-shadow: 0 6px 20px rgba(255, 107, 0, 0.3);
+    transition: all 0.25s ease;
+}
+
+.btn-hero-primary:hover {
+    filter: brightness(1.08);
+    transform: translateY(-2px);
+}
+
+.btn-hero-whatsapp {
+    display: inline-flex;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    color: #ffffff !important;
+    font-weight: 600;
+    font-size: 0.9rem;
+    padding: 12px 22px;
+    border-radius: 8px;
+    text-decoration: none !important;
+    transition: all 0.25s ease;
+}
+
+.btn-hero-whatsapp i {
+    color: #25d366;
+    font-size: 1.1rem;
+}
+
+.btn-hero-whatsapp:hover {
+    border-color: #25d366;
+    background: rgba(37, 211, 102, 0.12);
+    transform: translateY(-2px);
+}
+
+/* =========================================
+   ILUSTRACIÓN HERO — SOPORTE BILINGÜE
+   ========================================= */
+.hero-image-wrapper {
+    position: relative;
+    border-radius: 18px;
+    padding: 6px;
+    background: linear-gradient(135deg, rgba(255, 107, 0, 0.25), rgba(255, 255, 255, 0.05));
+    box-shadow: 0 22px 45px rgba(0, 0, 0, 0.4);
+    overflow: hidden;
+    transition: transform 0.3s ease;
+    animation: floatIllustration 6s ease-in-out infinite alternate;
+}
+
+.hero-image-wrapper:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 26px 55px rgba(255, 107, 0, 0.15);
+}
+
+.bilingue-hero-img {
+    border-radius: 12px;
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+/* Efecto de levedad suave para la ilustración */
+@keyframes floatIllustration {
+    0% { transform: translateY(0); }
+    100% { transform: translateY(-8px); }
+}
+
+/* Badge de métricas simplificadas en la base */
+.quick-stats-badge {
+    background: rgba(13, 33, 64, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(8px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+    border-radius: 12px;
+}
+
+.quick-stats-badge .border-secondary {
+    border-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+/* Ajustes de responsividad para pantallas móviles */
+@media (max-width: 991px) {
+    .hero-image-wrapper {
+        max-width: 480px;
+        margin: 0 auto 30px;
+    }
+    .quick-stats-badge {
+        max-width: 480px;
+        margin: 0 auto;
+    }
+}
+
+.page-hero-bilingue {
+    position: relative;
+    overflow: hidden;
+    padding: 130px 0 70px; /* Aumentado para despejar la barra de navegación fija */
+    background: radial-gradient(circle at 85% 20%, rgba(255, 107, 0, 0.14), transparent 45%),
+                linear-gradient(135deg, #07172e 0%, #0b2242 100%);
+}
+
+.page-hero-bilingue .page-title span {
+    color: var(--orange);
+    -webkit-text-fill-color: var(--orange);
+}
+
+@media (max-width: 767px) {
+    .page-hero-bilingue {
+        padding: 110px 0 55px;
+    }
+}
+
