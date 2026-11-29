@@ -3201,18 +3201,47 @@ textarea.input-tech { resize: vertical; min-height: 100px; }
     }
 }
 
-/* Centrado de badges y botones del Hero en dispositivos móviles */
+/* Centrado y distribución en móvil */
 @media (max-width: 991.98px) {
-    .page-hero-bilingue .d-flex.flex-wrap.align-items-center.mt-4 {
+    .page-hero .col-lg-7,
+    .page-hero-bilingue .col-lg-7 {
+        text-align: center !important;
+    }
+
+    .page-hero .page-icon,
+    .page-hero-bilingue .page-icon {
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+
+    .page-hero .d-flex.flex-wrap,
+    .page-hero-bilingue .d-flex.flex-wrap {
         justify-content: center !important;
         gap: 10px;
     }
 
-    /* Opcional: evita que los márgenes laterales de Bootstrap desvíen el centrado */
+    /* Resetear márgenes para que el gap y justify-content centren sin empujar a nueva línea */
+    .page-hero .lang-badge,
+    .page-hero .btn-hero-whatsapp,
+    .page-hero .btn-inner,
     .page-hero-bilingue .lang-badge,
     .page-hero-bilingue .btn-hero-whatsapp,
     .page-hero-bilingue .btn-inner {
-        margin-right: 0 !important;
         margin-left: 0 !important;
+        margin-right: 0 !important;
+    }
+}
+
+/* Ajuste compacto para celulares estrechos (< 430px) para mantener los 2 badges en la misma fila */
+@media (max-width: 430px) {
+    .page-hero-bilingue .lang-badge {
+        padding: 6px 10px !important;
+        font-size: 0.78rem !important;
+    }
+
+    .page-hero-bilingue .lang-badge .lang-tag {
+        padding: 2px 6px !important;
+        font-size: 0.7rem !important;
+        margin-right: 4px !important;
     }
 }
