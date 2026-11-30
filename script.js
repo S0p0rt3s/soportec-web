@@ -67,6 +67,22 @@
         });
     });
 
+    // Alternar ícono del menú hamburguesa ↔ X en mobile (Bootstrap 4)
+    if (window.jQuery) {
+        $(document).ready(function () {
+            $('.navbar-collapse').on('show.bs.collapse', function () {
+                var icon = $(this).closest('.navbar').find('.navbar-toggler i');
+                if (!icon.length) icon = $('#navTogglerIcon, .navbar-toggler i');
+                icon.removeClass('fa-bars').addClass('fa-times');
+            });
+            $('.navbar-collapse').on('hide.bs.collapse', function () {
+                var icon = $(this).closest('.navbar').find('.navbar-toggler i');
+                if (!icon.length) icon = $('#navTogglerIcon, .navbar-toggler i');
+                icon.removeClass('fa-times').addClass('fa-bars');
+            });
+        });
+    }
+
     /* ────────────────────────────────────────────────────────────
        2. HERO CANVAS — partículas flotantes
     ──────────────────────────────────────────────────────────── */
