@@ -2607,6 +2607,7 @@ textarea.input-tech { resize: vertical; min-height: 100px; }
     background: rgba(255, 107, 0, 0.05); /* Fondo naranja casi transparente */
     transition: all 0.3s ease;
     text-decoration: none;
+    white-space: nowrap;
 }
 
 /* Color naranja para la flecha */
@@ -2626,29 +2627,62 @@ textarea.input-tech { resize: vertical; min-height: 100px; }
 }/* --- AJUSTES DE VISIBILIDAD PARA MÓVILES (Smartphones y Tablets) --- */
 @media (max-width: 768px) {
     /* 1. Darle espacio suficiente al Hero para que el Navbar no tape el botón */
-    .page-hero {
+    .page-hero,
+    .page-hero-bilingue {
         padding-top: 130px !important;
     }
 
-    /* 2. Hacer el botón "Volver a Servicios" más legible y fácil de presionar */
+    /* 2. Fila superior: Volver a Servicios + Breadcrumb en columna para móviles */
+    .page-hero-top,
+    .page-hero .container > .d-flex.justify-content-between,
+    .page-hero-bilingue .container > .d-flex.justify-content-between {
+        flex-direction: column !important;
+        align-items: flex-start !important;
+        justify-content: flex-start !important;
+        gap: 6px !important;
+        margin-bottom: 1.25rem !important;
+        width: 100% !important;
+    }
+
+    /* 3. Hacer el botón "Volver a Servicios" nítido en una sola línea y fácil de presionar */
     .btn-back-services {
         display: inline-flex !important;
         align-items: center;
         justify-content: center;
-        padding: 10px 20px !important;
-        font-size: 0.9rem !important;
+        white-space: nowrap !important;
+        width: fit-content !important;
+        padding: 8px 16px !important;
+        font-size: 0.85rem !important;
         font-weight: 600 !important;
         background: rgba(11, 19, 43, 0.85) !important; /* Fondo oscuro sólido para resaltar */
         border: 1.5px solid #ff6b00 !important; /* Borde naranja claro */
         border-radius: 8px;
-        margin-top: 5px;
-        margin-bottom: 20px !important;
+        margin-top: 0 !important;
+        margin-bottom: 4px !important;
         box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
     }
 
     .btn-back-services i {
-        font-size: 1rem;
+        font-size: 0.95rem;
         color: #ff6b00 !important;
+    }
+
+    /* 4. Breadcrumb limpio y adaptado en móviles */
+    .page-hero-top nav,
+    .page-hero .container > .d-flex.justify-content-between nav,
+    .page-hero-bilingue .container > .d-flex.justify-content-between nav {
+        width: 100% !important;
+        text-align: left !important;
+    }
+
+    .breadcrumb-tech {
+        margin-bottom: 0 !important;
+        padding: 0 !important;
+    }
+
+    .breadcrumb-tech .breadcrumb-item a,
+    .breadcrumb-tech .breadcrumb-item.active {
+        font-size: 0.82rem !important;
     }
 }
 
@@ -3214,8 +3248,8 @@ textarea.input-tech { resize: vertical; min-height: 100px; }
         margin-right: auto !important;
     }
 
-    .page-hero .d-flex.flex-wrap,
-    .page-hero-bilingue .d-flex.flex-wrap {
+    .page-hero .col-lg-7 .d-flex.flex-wrap,
+    .page-hero-bilingue .col-lg-7 .d-flex.flex-wrap {
         justify-content: center !important;
         gap: 10px;
     }
@@ -3234,7 +3268,8 @@ textarea.input-tech { resize: vertical; min-height: 100px; }
 
 /* Ajuste compacto para celulares estrechos (< 480px) para mantener los 2 badges en la misma fila */
 @media (max-width: 480px) {
-    .page-hero-bilingue .d-flex.flex-wrap {
+    .page-hero-bilingue .lang-badges-wrap,
+    .page-hero-bilingue .col-lg-7 .d-flex.flex-wrap:has(.lang-badge) {
         flex-wrap: nowrap !important;
         justify-content: center !important;
         gap: 6px !important;
@@ -3257,3 +3292,4 @@ textarea.input-tech { resize: vertical; min-height: 100px; }
         margin-right: 4px !important;
     }
 }
+
