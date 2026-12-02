@@ -1908,12 +1908,6 @@ textarea.input-tech { resize: vertical; min-height: 100px; }
 
 .page-hero .container { position: relative; z-index: 2; }
 
-.breadcrumb-tech { background: transparent; padding: 0; margin-bottom: 20px; }
-.breadcrumb-tech .breadcrumb-item a { color: rgba(255,255,255,0.5); text-decoration: none; font-size: 0.85rem; transition: color 0.3s; }
-.breadcrumb-tech .breadcrumb-item a:hover { color: var(--orange); }
-.breadcrumb-tech .breadcrumb-item.active { color: var(--orange); font-size: 0.85rem; }
-.breadcrumb-tech .breadcrumb-item + .breadcrumb-item::before { color: rgba(255,255,255,0.3); }
-
 .page-title {
     font-family: var(--font-display);
     font-size: clamp(28px, 5vw, 52px);
@@ -2207,31 +2201,55 @@ textarea.input-tech { resize: vertical; min-height: 100px; }
     z-index: 2;
 }
 
-/* Breadcrumb */
+/* Breadcrumb — chips interactivos */
 .breadcrumb-tech {
     background: transparent;
     padding: 0;
     margin-bottom: 20px;
-}
-
-.breadcrumb-tech .breadcrumb-item a {
-    color: rgba(255,255,255,0.6);
-    text-decoration: none;
-    font-size: 0.85rem;
-    transition: color 0.3s;
-}
-
-.breadcrumb-tech .breadcrumb-item a:hover {
-    color: var(--orange);
-}
-
-.breadcrumb-tech .breadcrumb-item.active {
-    color: var(--orange);
-    font-size: 0.85rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px;
 }
 
 .breadcrumb-tech .breadcrumb-item + .breadcrumb-item::before {
-    color: rgba(255,255,255,0.4);
+    content: "/";
+    color: rgba(255,255,255,0.3);
+    padding: 0 4px;
+    font-size: 0.75rem;
+}
+
+/* Links como chips táctiles */
+.breadcrumb-tech .breadcrumb-item a {
+    display: inline-block;
+    padding: 4px 14px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: rgba(255,255,255,0.7);
+    background: rgba(255,255,255,0.07);
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 50px;
+    text-decoration: none;
+    transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.breadcrumb-tech .breadcrumb-item a:hover {
+    background: rgba(255, 107, 0, 0.15);
+    color: #ff6b00;
+    border-color: rgba(255, 107, 0, 0.5);
+    box-shadow: 0 0 8px rgba(255, 107, 0, 0.2);
+}
+
+/* Item activo (página actual) — chip naranja */
+.breadcrumb-tech .breadcrumb-item.active {
+    display: inline-block;
+    padding: 4px 14px;
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: #ff6b00;
+    background: rgba(255, 107, 0, 0.12);
+    border: 1px solid rgba(255, 107, 0, 0.45);
+    border-radius: 50px;
 }
 
 /* Título de página */
@@ -2644,30 +2662,40 @@ textarea.input-tech { resize: vertical; min-height: 100px; }
         width: 100% !important;
     }
 
-    /* 3. Hacer el botón "Volver a Servicios" nítido en una sola línea y fácil de presionar */
+    /* 3. Botón "Volver a Servicios" — aspecto de botón interactivo en móvil */
     .btn-back-services {
         display: inline-flex !important;
         align-items: center;
         justify-content: center;
+        gap: 8px;
         white-space: nowrap !important;
         width: fit-content !important;
-        padding: 8px 16px !important;
-        font-size: 0.85rem !important;
-        font-weight: 600 !important;
-        background: rgba(11, 19, 43, 0.85) !important; /* Fondo oscuro sólido para resaltar */
-        border: 1.5px solid #ff6b00 !important; /* Borde naranja claro */
-        border-radius: 8px;
+        padding: 10px 20px !important;
+        font-size: 0.88rem !important;
+        font-weight: 700 !important;
+        letter-spacing: 0.03em;
+        color: #ffffff !important;
+        background: linear-gradient(135deg, rgba(255, 107, 0, 0.18) 0%, rgba(11, 19, 43, 0.92) 100%) !important;
+        border: 2px solid #ff6b00 !important;
+        border-radius: 50px !important; /* Píldora */
         margin-top: 0 !important;
         margin-bottom: 4px !important;
-        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+        box-shadow: 0 0 12px rgba(255, 107, 0, 0.35), 0 4px 14px rgba(0, 0, 0, 0.4) !important;
+        transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease !important;
+        -webkit-tap-highlight-color: transparent;
+    }
+
+    .btn-back-services:active {
+        transform: scale(0.96) !important;
+        box-shadow: 0 0 6px rgba(255, 107, 0, 0.5) !important;
     }
 
     .btn-back-services i {
-        font-size: 0.95rem;
+        font-size: 0.9rem;
         color: #ff6b00 !important;
     }
 
-    /* 4. Breadcrumb limpio y adaptado en móviles */
+    /* 4. Breadcrumb — estilo de chips / pastillas interactivas en móvil */
     .page-hero-top nav,
     .page-hero .container > .d-flex.justify-content-between nav,
     .page-hero-bilingue .container > .d-flex.justify-content-between nav {
@@ -2676,13 +2704,52 @@ textarea.input-tech { resize: vertical; min-height: 100px; }
     }
 
     .breadcrumb-tech {
+        display: flex !important;
+        flex-wrap: wrap !important;
+        align-items: center !important;
+        gap: 4px !important;
         margin-bottom: 0 !important;
         padding: 0 !important;
     }
 
-    .breadcrumb-tech .breadcrumb-item a,
+    /* Separador nativo de Bootstrap oculto: usamos gap */
+    .breadcrumb-tech .breadcrumb-item + .breadcrumb-item::before {
+        content: "/" !important;
+        color: rgba(255, 255, 255, 0.35) !important;
+        padding: 0 2px !important;
+        font-size: 0.75rem !important;
+    }
+
+    /* Links del breadcrumb como chips táctiles */
+    .breadcrumb-tech .breadcrumb-item a {
+        display: inline-block !important;
+        padding: 4px 12px !important;
+        font-size: 0.78rem !important;
+        font-weight: 600 !important;
+        color: rgba(255, 255, 255, 0.75) !important;
+        background: rgba(255, 255, 255, 0.07) !important;
+        border: 1px solid rgba(255, 255, 255, 0.15) !important;
+        border-radius: 50px !important;
+        text-decoration: none !important;
+        transition: background 0.2s ease, color 0.2s ease !important;
+        -webkit-tap-highlight-color: transparent;
+    }
+
+    .breadcrumb-tech .breadcrumb-item a:active {
+        background: rgba(255, 107, 0, 0.2) !important;
+        color: #ff6b00 !important;
+    }
+
+    /* Item activo (página actual) como chip naranja */
     .breadcrumb-tech .breadcrumb-item.active {
-        font-size: 0.82rem !important;
+        display: inline-block !important;
+        padding: 4px 12px !important;
+        font-size: 0.78rem !important;
+        font-weight: 700 !important;
+        color: #ff6b00 !important;
+        background: rgba(255, 107, 0, 0.12) !important;
+        border: 1px solid rgba(255, 107, 0, 0.4) !important;
+        border-radius: 50px !important;
     }
 }
 
