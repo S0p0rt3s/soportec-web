@@ -3331,59 +3331,32 @@ textarea.input-tech { resize: vertical; min-height: 100px; }
         margin-left: 0 !important;
         margin-right: 0 !important;
     }
+}
 
-    /* ── Badges en móvil: una fila uniforme, 3 columnas ── */
-    .page-hero .d-flex.flex-wrap:has(.lang-badge),
-    .page-hero-bilingue .d-flex.flex-wrap:has(.lang-badge),
-    .col-lg-7 .d-flex.flex-wrap:has(.lang-badge) {
-        display: flex !important;
+/* Ajuste compacto para celulares estrechos (< 480px) para mantener los 2 badges en la misma fila */
+@media (max-width: 480px) {
+    .page-hero-bilingue .lang-badges-wrap,
+    .page-hero-bilingue .col-lg-7 .d-flex.flex-wrap:has(.lang-badge) {
         flex-wrap: nowrap !important;
+        justify-content: center !important;
         gap: 6px !important;
-        margin: 0 !important;
-        padding: 0 !important;
-        width: 100% !important;
-        overflow: visible !important;
     }
 
-    .lang-badge {
-        flex: 1 1 0 !important;       /* cada badge ocupa el mismo ancho */
-        min-width: 0 !important;       /* permite que se compriman */
+    .page-hero-bilingue .lang-badge {
         display: inline-flex !important;
         align-items: center !important;
         justify-content: center !important;
-        gap: 4px !important;
-        padding: 7px 6px !important;
-        font-size: 0.7rem !important;
-        margin: 0 !important;
-        border-radius: 6px !important;
+        width: auto !important;
+        flex: 0 1 auto !important;
+        padding: 6px 8px !important;
+        font-size: 0.72rem !important;
         white-space: nowrap !important;
-        text-align: center !important;
     }
 
-    .lang-tag {
+    .page-hero-bilingue .lang-badge .lang-tag {
         padding: 2px 5px !important;
-        font-size: 0.63rem !important;
-        letter-spacing: 0.03em !important;
-        flex-shrink: 0 !important;
-    }
-}
-
-/* Ajuste para celulares muy estrechos (< 480px) */
-@media (max-width: 480px) {
-    .page-hero .d-flex.flex-wrap:has(.lang-badge),
-    .page-hero-bilingue .d-flex.flex-wrap:has(.lang-badge),
-    .col-lg-7 .d-flex.flex-wrap:has(.lang-badge) {
-        gap: 4px !important;
-    }
-
-    .lang-badge {
-        padding: 6px 4px !important;
         font-size: 0.65rem !important;
-    }
-
-    .lang-tag {
-        padding: 2px 4px !important;
-        font-size: 0.58rem !important;
+        margin-right: 4px !important;
     }
 }
 
