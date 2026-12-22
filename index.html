@@ -38,7 +38,13 @@
     <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.2.1/js/bootstrap.min.js"></script>
 </head>
 <body>
-
+<!-- Pantalla de carga (Preloader) -->
+<div id="pageLoader" class="page-loader" aria-hidden="true">
+    <div class="loader-content">
+        <div class="loader-spinner"></div>
+        <span class="loader-text">Cargando SOportec...</span>
+    </div>
+</div>
 <!-- ============================================================
      NAVBAR
 ============================================================ -->
@@ -393,7 +399,6 @@
                 </div><!-- /pasarela-track -->
             </div><!-- /pasarela-viewport -->
 
-            <!-- Controles del carrusel: flechas + barra de progreso -->
             <!-- Controles del carrusel: barra de progreso + flechas juntas a la derecha -->
             <div class="pasarela-controls">
                 <div class="pasarela-progress" id="pasarelaProgress" aria-hidden="true">
@@ -960,6 +965,38 @@ document.addEventListener('DOMContentLoaded', function () {
 });
 </script>
 
+<!-- <<< PEGA EL SCRIPT DEL PRELOADER AQUÍ >>> -->
+<!-- Preloader + Iniciar siempre arriba -->
+<script>
+(function () {
+    if ('scrollRestoration' in history) {
+        history.scrollRestoration = 'manual';
+    }
+    window.scrollTo(0, 0);
+
+    const loader = document.getElementById('pageLoader');
+    if (!loader) return;
+
+    const minDisplayTime = 1500; // Tiempo mínimo en milisegundos (1500 = 1.5 segundos)
+    const startTime = Date.now();
+
+    function hideLoader() {
+        const elapsed = Date.now() - startTime;
+        const remaining = Math.max(0, minDisplayTime - elapsed);
+
+        setTimeout(() => {
+            window.scrollTo(0, 0);
+            loader.classList.add('hidden');
+        }, remaining);
+    }
+
+    window.addEventListener('load', hideLoader);
+    setTimeout(() => loader.classList.add('hidden'), 4000); // Respaldo de seguridad
+})();
+</script>
+
+</body>
+</html>
 </body>
 </html>
 </body>
