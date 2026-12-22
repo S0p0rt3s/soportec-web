@@ -16,7 +16,7 @@
     <!-- Font Awesome 4 -->
     <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
     <!-- Estilos propios (con versionado para forzar actualizacion en moviles) -->
-    <link rel="stylesheet" href="style.css?v=2.2">
+    <link rel="stylesheet" href="style.css?v=11">
 
     <!-- jQuery + Bootstrap JS -->
     <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
@@ -73,6 +73,56 @@
     <div class="hero-orb hero-orb-1" aria-hidden="true"></div>
     <div class="hero-orb hero-orb-2" aria-hidden="true"></div>
 
+    <!-- Carrusel de fondo en tamaño completo (detrás del texto) -->
+    <div class="hero-banner-wrap hero-banner-bg" aria-hidden="true">
+        <div id="heroCarousel" class="carousel slide carousel-fade h-100" data-ride="carousel" data-interval="4000" data-pause="false">
+            <div class="carousel-inner h-100">
+                <!-- Slide 1: Equipo en oficina -->
+                <div class="carousel-item active h-100">
+                    <img src="Imagenes/images/Soporte-Empresarial.jfif"
+                         alt="Equipo de profesionales TI en oficina moderna"
+                         class="hero-banner-img">
+                    <div class="hero-banner-overlay" aria-hidden="true"></div>
+                </div>
+                <!-- Slide 2: Técnico en soporte remoto -->
+                <div class="carousel-item h-100">
+                    <img src="Imagenes/images/soporte-Remoto.jfif"
+                         alt="Técnico brindando soporte remoto con múltiples pantallas"
+                         class="hero-banner-img">
+                    <div class="hero-banner-overlay" aria-hidden="true"></div>
+                </div>
+                <!-- Slide 3: Cableado estructurado / servidores -->
+                <div class="carousel-item h-100">
+                    <img src="Imagenes/images/Infraestructura-Servidores.jfif"
+                         alt="Rack de servidores y cableado estructurado profesional"
+                         class="hero-banner-img">
+                    <div class="hero-banner-overlay" aria-hidden="true"></div>
+                </div>
+                <!-- Slide 4: Redes y conectividad -->
+                <div class="carousel-item h-100">
+                    <img src="Imagenes/images/Redes-Conectividad.jfif"
+                         alt="Gabinete de red con switches y cableado organizado"
+                         class="hero-banner-img">
+                    <div class="hero-banner-overlay" aria-hidden="true"></div>
+                </div>
+                <!-- Slide 5: Soporte técnico presencial -->
+                <div class="carousel-item h-100">
+                    <img src="Imagenes/images/Visitas-Presenciales.jfif"
+                         alt="Técnico realizando soporte presencial en empresa"
+                         class="hero-banner-img">
+                    <div class="hero-banner-overlay" aria-hidden="true"></div>
+                </div>
+                <!-- Slide 6: Gestión Empresarial / Cloud TI -->
+                <div class="carousel-item h-100">
+                    <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=1600&q=80"
+                         alt="Equipo TI gestionando infraestructura y soporte empresarial"
+                         class="hero-banner-img">
+                    <div class="hero-banner-overlay" aria-hidden="true"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
     <div class="container hero-content">
         <div class="row justify-content-center">
             <div class="col-lg-8 col-md-10 text-center hero-text-block">
@@ -123,134 +173,6 @@
                         <span class="hero-stat-label">Disponibilidad</span>
                     </div>
                 </div>
-            </div>
-        </div>
-
-        <!-- Carrusel horizontal de imágenes TI -->
-        <div class="hero-banner-wrap fade-in-up" style="animation-delay:0.8s">
-
-            <div id="heroCarousel" class="carousel slide" data-ride="carousel" data-interval="4000" data-pause="hover">
-
-                <div class="carousel-inner">
-                    <!-- Slide 1: Equipo en oficina -->
-                    <div class="carousel-item active">
-                        <img src="Imagenes/images/Soporte-Empresarial.jfif"
-                             alt="Equipo de profesionales TI en oficina moderna"
-                             class="hero-banner-img">
-                        <div class="hero-banner-overlay" aria-hidden="true"></div>
-                        <div class="carousel-caption-tech">
-                            <span>Soporte Empresarial</span>
-                        </div>
-                    </div>
-                    <!-- Slide 2: Técnico en soporte remoto -->
-                    <div class="carousel-item">
-                        <img src="Imagenes/images/soporte-Remoto.jfif"
-                             alt="Técnico brindando soporte remoto con múltiples pantallas"
-                             class="hero-banner-img">
-                        <div class="hero-banner-overlay" aria-hidden="true"></div>
-                        <div class="carousel-caption-tech">
-                            <span>Soporte Remoto 24/7</span>
-                        </div>
-                    </div>
-                    <!-- Slide 3: Cableado estructurado / servidores -->
-                    <div class="carousel-item">
-                        <img src="Imagenes/images/Infraestructura-Servidores.jfif"
-                             alt="Rack de servidores y cableado estructurado profesional"
-                             class="hero-banner-img">
-                        <div class="hero-banner-overlay" aria-hidden="true"></div>
-                        <div class="carousel-caption-tech">
-                            <span>Infraestructura & Servidores</span>
-                        </div>
-                    </div>
-                    <!-- Slide 4: Redes y conectividad -->
-                    <div class="carousel-item">
-                        <img src="Imagenes/images/Redes-Conectividad.jfif"
-                             alt="Gabinete de red con switches y cableado organizado"
-                             class="hero-banner-img">
-                        <div class="hero-banner-overlay" aria-hidden="true"></div>
-                        <div class="carousel-caption-tech">
-                            <span>Redes & Conectividad</span>
-                        </div>
-                    </div>
-                    <!-- Slide 5: Soporte técnico presencial -->
-                    <div class="carousel-item">
-                        <img src="Imagenes/images/Visitas-Presenciales.jfif"
-                             alt="Técnico realizando soporte presencial en empresa"
-                             class="hero-banner-img">
-                        <div class="hero-banner-overlay" aria-hidden="true"></div>
-                        <div class="carousel-caption-tech">
-                            <span>Visitas Presenciales</span>
-                        </div>
-                    </div>
-
-                    <!-- Slide 6: Microsoft Intune -->
-                    <div class="carousel-item carousel-item-intune">
-                        <div class="intune-slide">
-                            <div class="intune-bg" aria-hidden="true"></div>
-                            <div class="intune-content">
-                            <div class="intune-logo-wrap">
-                                <!-- Logo Microsoft (4 cuadros) -->
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 23 23" class="intune-ms-icon" aria-label="Microsoft">
-                                    <path fill="#f35325" d="M1 1h10v10H1z"/>
-                                    <path fill="#81bc06" d="M12 1h10v10H12z"/>
-                                    <path fill="#05a6f0" d="M1 12h10v10H1z"/>
-                                    <path fill="#ffba08" d="M12 12h10v10H12z"/>
-                                </svg>
-                                <!-- Nombre del producto tipografía -->
-                                <div class="intune-product-name">
-                                    <span class="intune-ms-text">Microsoft</span>
-                                    <span class="intune-product-text">Intune</span>
-                                </div>
-                            </div>
-                                <div class="intune-text">
-                                    <h3 class="intune-title">Gestión Empresarial con<br><strong>Microsoft Intune</strong></h3>
-                                    <p class="intune-desc">Administración centralizada de dispositivos, políticas de seguridad y acceso condicional para toda tu organización.</p>
-                                    <div class="intune-tags">
-                                        <span><i class="fa fa-check"></i> MDM & MAM</span>
-                                        <span><i class="fa fa-check"></i> Active Directory</span>
-                                        <span><i class="fa fa-check"></i> Azure AD</span>
-                                        <span><i class="fa fa-check"></i> Conditional Access</span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="carousel-caption-tech">
-                            <span>Microsoft Intune & Azure AD</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Controles -->
-                <a class="carousel-control-prev hero-carousel-ctrl" href="#heroCarousel" role="button" data-slide="prev">
-                    <i class="fa fa-chevron-left" aria-hidden="true"></i>
-                    <span class="sr-only">Anterior</span>
-                </a>
-                <a class="carousel-control-next hero-carousel-ctrl" href="#heroCarousel" role="button" data-slide="next">
-                    <i class="fa fa-chevron-right" aria-hidden="true"></i>
-                    <span class="sr-only">Siguiente</span>
-                </a>
-
-            </div>
-
-            <!-- Indicadores externos (debajo del carrusel) -->
-            <ol class="carousel-indicators hero-carousel-indicators" id="heroCarouselIndicators">
-                <li data-target="#heroCarousel" data-slide-to="0" class="active"></li>
-                <li data-target="#heroCarousel" data-slide-to="1"></li>
-                <li data-target="#heroCarousel" data-slide-to="2"></li>
-                <li data-target="#heroCarousel" data-slide-to="3"></li>
-                <li data-target="#heroCarousel" data-slide-to="4"></li>
-                <li data-target="#heroCarousel" data-slide-to="5"></li>
-            </ol>
-
-            <!-- Chips flotantes -->
-            <div class="float-chip float-chip-1">
-                <i class="fa fa-shield"></i> Seguro
-            </div>
-            <div class="float-chip float-chip-2">
-                <i class="fa fa-bolt"></i> Rápido
-            </div>
-            <div class="float-chip float-chip-3">
-                <i class="fa fa-check-circle"></i> Confiable
             </div>
         </div>
     </div>
@@ -313,207 +235,166 @@
             <button class="svc-tab" data-filter="b2c">Hogares (B2C)</button>
         </div>
 
-        <!-- Grid de servicios -->
-<div class="row services-grid" id="servicesGrid">
-    
-    <!-- 1 · Soporte Técnico Bilingüe -->
-<div class="col-lg-4 col-md-6 mb-4 svc-item" data-cat="b2b b2c">
-    <a href="soporte-bilingue.html" class="flip-card-wrapper reveal text-decoration-none d-block" style="cursor: pointer;">
-        <div class="flip-card-inner">
-            <!-- CARA FRONTAL -->
-            <div class="flip-card-front glass-card" style="background-image: linear-gradient(rgba(15, 23, 42, 0.75), rgba(15, 23, 42, 0.85)), url('Imagenes/images/soporte-bilingue.jpg.jfif'); background-size: cover; background-position: center; color: white;">
-                <div class="glass-card-icon" style="background-color: #E65C00; width: 54px; height: 54px; display: inline-flex; align-items: center; justify-content: center; border-radius: 12px; margin-bottom: 15px;">
-                    <i class="fa fa-language" style="color: #ffffff; font-size: 26px;"></i>
+        <!-- Carrusel pasarela de servicios -->
+        <div class="pasarela-carousel reveal" id="servicesCarousel">
+            <div class="pasarela-viewport" id="pasarelaViewport">
+                <div class="pasarela-track" id="pasarelaTrack">
+
+                    <!-- 1 · Soporte Técnico Bilingüe -->
+                    <div class="pasarela-slide svc-item" data-cat="b2b b2c">
+                        <a href="soporte-bilingue.html" class="pasarela-card"
+                           style="background-image:url('Imagenes/images/soporte-bilingue.jpg.jfif');">
+                            <span class="pasarela-card-icon"><i class="fa fa-language"></i></span>
+                            <div class="pasarela-card-overlay" aria-hidden="true"></div>
+                            <div class="pasarela-card-body">
+                                <span class="pasarela-card-tag">B2B · B2C</span>
+                                <h4 class="pasarela-card-title">Soporte Técnico Bilingüe</h4>
+                                <span class="pasarela-card-accent" aria-hidden="true"></span>
+                                <p class="pasarela-card-desc">Atención especializada en inglés y español para empresas con equipos internacionales o colaboradores extranjeros. Sin barreras de comunicación.</p>
+                            </div>
+                        </a>
+                    </div>
+
+                    <!-- 2 · Soporte por Tickets -->
+                    <div class="pasarela-slide svc-item" data-cat="b2b">
+                        <a href="atencion-tickets.html" class="pasarela-card"
+                           style="background-image:url('Imagenes/images/tickets.jpg.jfif');">
+                            <span class="pasarela-card-icon"><i class="fa fa-ticket"></i></span>
+                            <div class="pasarela-card-overlay" aria-hidden="true"></div>
+                            <div class="pasarela-card-body">
+                                <span class="pasarela-card-tag">B2B</span>
+                                <h4 class="pasarela-card-title">Soporte por Tickets (Helpdesk)</h4>
+                                <span class="pasarela-card-accent" aria-hidden="true"></span>
+                                <p class="pasarela-card-desc">Gestión centralizada de incidentes con trazabilidad completa, priorización por SLA y reportes de gestión. Ninguna solicitud queda sin atender.</p>
+                            </div>
+                        </a>
+                    </div>
+
+                    <!-- 3 · Cableado Estructurado -->
+                    <div class="pasarela-slide svc-item" data-cat="b2b">
+                        <a href="cableado-estructurado.html" class="pasarela-card"
+                           style="background-image:url('Imagenes/images/cableado.jpg.jfif');">
+                            <span class="pasarela-card-icon"><img src="Imagenes/images/router.svg" alt="" class="pasarela-icon-svg"></span>
+                            <div class="pasarela-card-overlay" aria-hidden="true"></div>
+                            <div class="pasarela-card-body">
+                                <span class="pasarela-card-tag">B2B</span>
+                                <h4 class="pasarela-card-title">Cableado Estructurado</h4>
+                                <span class="pasarela-card-accent" aria-hidden="true"></span>
+                                <p class="pasarela-card-desc">Diseño e implementación de redes físicas con Cat6/Cat6A. Gabinetes organizados, certificados y documentados para máxima eficiencia operativa.</p>
+                            </div>
+                        </a>
+                    </div>
+
+                    <!-- 4 · Visitas Presenciales -->
+                    <div class="pasarela-slide svc-item" data-cat="b2b b2c">
+                        <a href="visitas-tecnicas.html" class="pasarela-card"
+                           style="background-image:url('Imagenes/images/visitas.jpg.jfif');">
+                            <span class="pasarela-card-icon"><img src="Imagenes/images/person-raised-hand.svg" alt="" class="pasarela-icon-svg"></span>
+                            <div class="pasarela-card-overlay" aria-hidden="true"></div>
+                            <div class="pasarela-card-body">
+                                <span class="pasarela-card-tag">B2B · B2C</span>
+                                <h4 class="pasarela-card-title">Visitas Presenciales</h4>
+                                <span class="pasarela-card-accent" aria-hidden="true"></span>
+                                <p class="pasarela-card-desc">Soporte técnico in situ en tu oficina o domicilio. Resolvemos problemas complejos que requieren presencia física, con atención rápida.</p>
+                            </div>
+                        </a>
+                    </div>
+
+                    <!-- 5 · Mantenimiento de Servidores -->
+                    <div class="pasarela-slide svc-item" data-cat="b2b">
+                        <a href="servidores.html" class="pasarela-card"
+                           style="background-image:url('Imagenes/images/servidores.jpg.jfif');">
+                            <span class="pasarela-card-icon"><img src="Imagenes/images/hdd-rack.svg" alt="" class="pasarela-icon-svg"></span>
+                            <div class="pasarela-card-overlay" aria-hidden="true"></div>
+                            <div class="pasarela-card-body">
+                                <span class="pasarela-card-tag">B2B</span>
+                                <h4 class="pasarela-card-title">Mantenimiento de Servidores</h4>
+                                <span class="pasarela-card-accent" aria-hidden="true"></span>
+                                <p class="pasarela-card-desc">Optimización preventiva y correctiva de infraestructura crítica. Monitoreo, actualizaciones y gestión de backups para garantizar disponibilidad 24/7.</p>
+                            </div>
+                        </a>
+                    </div>
+
+                    <!-- 6 · Páginas Web -->
+                    <div class="pasarela-slide svc-item" data-cat="b2b">
+                        <a href="disenio-web.html" class="pasarela-card"
+                           style="background-image:url('Imagenes/images/disenio-web.jpg.jfif');">
+                            <span class="pasarela-card-icon"><i class="fa fa-globe"></i></span>
+                            <div class="pasarela-card-overlay" aria-hidden="true"></div>
+                            <div class="pasarela-card-body">
+                                <span class="pasarela-card-tag">B2B</span>
+                                <h4 class="pasarela-card-title">Diseño de Páginas Web</h4>
+                                <span class="pasarela-card-accent" aria-hidden="true"></span>
+                                <p class="pasarela-card-desc">Desarrollo de sitios web a medida, responsivos y optimizados. Diseño de interfaces modernas e interactivas para impulsar la presencia digital de tu negocio.</p>
+                            </div>
+                        </a>
+                    </div>
+
+                    <!-- 7 · Redes y Conectividad -->
+                    <div class="pasarela-slide svc-item" data-cat="b2b b2c">
+                        <a href="redes-conectividad.html" class="pasarela-card"
+                           style="background-image:url('Imagenes/images/redes.jpg.jfif');">
+                            <span class="pasarela-card-icon"><i class="fa fa-wifi"></i></span>
+                            <div class="pasarela-card-overlay" aria-hidden="true"></div>
+                            <div class="pasarela-card-body">
+                                <span class="pasarela-card-tag">B2B · B2C</span>
+                                <h4 class="pasarela-card-title">Redes y Conectividad</h4>
+                                <span class="pasarela-card-accent" aria-hidden="true"></span>
+                                <p class="pasarela-card-desc">Instalación y configuración de Switches y Access Points de Cisco, Aruba y Huawei. Redes WiFi de alta densidad, VLANs y segmentación de red corporativa.</p>
+                            </div>
+                        </a>
+                    </div>
+
+                    <!-- 8 · Suministro de Accesorios -->
+                    <div class="pasarela-slide svc-item" data-cat="b2b b2c">
+                        <a href="suministro-accesorios.html" class="pasarela-card"
+                           style="background-image:url('Imagenes/images/accesorios.jpg.jfif');">
+                            <span class="pasarela-card-icon"><i class="fa fa-shopping-cart"></i></span>
+                            <div class="pasarela-card-overlay" aria-hidden="true"></div>
+                            <div class="pasarela-card-body">
+                                <span class="pasarela-card-tag">B2B · B2C</span>
+                                <h4 class="pasarela-card-title">Suministro de Accesorios</h4>
+                                <span class="pasarela-card-accent" aria-hidden="true"></span>
+                                <p class="pasarela-card-desc">Venta y provisión de periféricos, hardware tecnológico y consumibles. Asesoría personalizada para elegir los equipos que mejor se adaptan a tu presupuesto y necesidades.</p>
+                            </div>
+                        </a>
+                    </div>
+
+                    <!-- 9 · Formateo y Preparación -->
+                    <div class="pasarela-slide svc-item" data-cat="b2b">
+                        <a href="formateo-equipos.html" class="pasarela-card"
+                           style="background-image:url('Imagenes/images/formateo.jpg.jfif');">
+                            <span class="pasarela-card-icon"><i class="fa fa-laptop"></i></span>
+                            <div class="pasarela-card-overlay" aria-hidden="true"></div>
+                            <div class="pasarela-card-body">
+                                <span class="pasarela-card-tag">B2B · B2C</span>
+                                <h4 class="pasarela-card-title">Formateo y Preparación</h4>
+                                <span class="pasarela-card-accent" aria-hidden="true"></span>
+                                <p class="pasarela-card-desc">Restauración total y configuración a medida. Incluye instalación limpia del sistema operativo, respaldo de datos, actualización de drivers y software esencial.</p>
+                            </div>
+                        </a>
+                    </div>
+
+                </div><!-- /pasarela-track -->
+            </div><!-- /pasarela-viewport -->
+
+            <!-- Controles del carrusel: flechas + barra de progreso -->
+            <!-- Controles del carrusel: barra de progreso + flechas juntas a la derecha -->
+            <div class="pasarela-controls">
+                <div class="pasarela-progress" id="pasarelaProgress" aria-hidden="true">
+                    <div class="pasarela-progress-fill" id="pasarelaProgressFill"></div>
                 </div>
-                <div class="glass-card-tag" style="color: #60A5FA;">B2B · B2C</div>
-                <h4 class="glass-card-title font-weight-bold text-white">Soporte Técnico Bilingüe</h4>
-                <p class="glass-card-text text-light">Atención especializada en <strong class="text-white">inglés y español</strong> para empresas con equipos internacionales o colaboradores extranjeros. Sin barreras de comunicación.</p>
-                <div class="glass-card-footer border-top border-secondary pt-3 mt-auto">
-                    <span class="glass-card-link text-info font-weight-bold">HAZ CLIC AQUÍ <i class="fa fa-hand-pointer-o ml-1"></i></span>
-                </div>
+                <button type="button" class="pasarela-arrow" id="pasarelaPrev" aria-label="Servicio anterior">
+                    <i class="fa fa-caret-left" style="font-size:1.5rem;"></i>
+                </button>
+                <button type="button" class="pasarela-arrow" id="pasarelaNext" aria-label="Servicio siguiente">
+                    <i class="fa fa-caret-right" style="font-size:1.5rem;"></i>
+                </button>
             </div>
-            <!-- CARA TRASERA -->
-            <div class="flip-card-back" style="background-image: url('Imagenes/images/soporte-bilingue.jpg.jfif'); background-size: cover; background-position: center; border-radius: 16px;"></div>
-        </div>
-    </a>
-</div>
-
-    <!-- 2 · Soporte por Tickets -->
-    <div class="col-lg-4 col-md-6 mb-4 svc-item" data-cat="b2b">
-        <a href="atencion-tickets.html" class="flip-card-wrapper reveal text-decoration-none d-block" style="cursor: pointer; animation-delay:0.05s">
-            <div class="flip-card-inner">
-                <div class="flip-card-front glass-card" style="background-image: linear-gradient(rgba(15, 23, 42, 0.75), rgba(15, 23, 42, 0.85)), url('Imagenes/images/tickets.jpg.jfif'); background-size: cover; background-position: center; color: white;">
-                    <div class="glass-card-icon" style="background-color: #E65C00; width: 54px; height: 54px; display: inline-flex; align-items: center; justify-content: center; border-radius: 12px; margin-bottom: 15px;">
-                        <i class="fa fa-ticket" style="color: #ffffff; font-size: 26px;"></i>
-                    </div>
-                    <div class="glass-card-tag" style="color: #60A5FA;">B2B</div>
-                    <h4 class="glass-card-title font-weight-bold text-white">Soporte por Tickets (Helpdesk)</h4>
-                    <p class="glass-card-text text-light">Gestión centralizada de incidentes con trazabilidad completa, priorización por SLA y reportes de gestión. Ninguna solicitud queda sin atender.</p>
-                    <div class="glass-card-footer border-top border-secondary pt-3 mt-auto">
-                        <span class="glass-card-link text-info font-weight-bold">HAZ CLIC AQUÍ <i class="fa fa-hand-pointer-o ml-1"></i></span>
-                    </div>
-                </div>
-                <div class="flip-card-back" style="background-image: url('Imagenes/images/tickets.jpg.jfif'); background-size: cover; background-position: center; border-radius: 16px;"></div>
-            </div>
-        </a>
-    </div>
-
-    <!-- 3 · Cableado Estructurado -->
-    <div class="col-lg-4 col-md-6 mb-4 svc-item" data-cat="b2b">
-        <a href="cableado-estructurado.html" class="flip-card-wrapper reveal text-decoration-none d-block" style="cursor: pointer; animation-delay:0.1s">
-            <div class="flip-card-inner">
-                <div class="flip-card-front glass-card" style="background-image: linear-gradient(rgba(15, 23, 42, 0.75), rgba(15, 23, 42, 0.85)), url('Imagenes/images/cableado.jpg.jfif'); background-size: cover; background-position: center; color: white;">
-                    <div class="glass-card-icon" style="background-color: #E65C00; width: 54px; height: 54px; display: inline-flex; align-items: center; justify-content: center; border-radius: 12px; margin-bottom: 15px;">
-                        <img src="Imagenes/images/router.svg" alt="Cableado" class="card-svg-icon" style="width: 26px; height: 26px; filter: brightness(0) invert(1);">
-                    </div>
-                    <div class="glass-card-tag" style="color: #60A5FA;">B2B</div>
-                    <h4 class="glass-card-title font-weight-bold text-white">Cableado Estructurado</h4>
-                    <p class="glass-card-text text-light">Diseño e implementación de redes físicas con Cat6/Cat6A. Gabinetes organizados, certificados y documentados para máxima eficiencia operativa.</p>
-                    <div class="glass-card-footer border-top border-secondary pt-3 mt-auto">
-                        <span class="glass-card-link text-info font-weight-bold">HAZ CLIC AQUÍ <i class="fa fa-hand-pointer-o ml-1"></i></span>
-                    </div>
-                </div>
-                <div class="flip-card-back" style="background-image: url('Imagenes/images/cableado.jpg.jfif'); background-size: cover; background-position: center; border-radius: 16px;"></div>
-            </div>
-        </a>
-    </div>
-
-    <!-- 4 · Visitas Presenciales -->
-    <div class="col-lg-4 col-md-6 mb-4 svc-item" data-cat="b2b b2c">
-        <a href="visitas-tecnicas.html" class="flip-card-wrapper reveal text-decoration-none d-block" style="cursor: pointer; animation-delay:0.15s">
-            <div class="flip-card-inner">
-                <div class="flip-card-front glass-card" style="background-image: linear-gradient(rgba(15, 23, 42, 0.75), rgba(15, 23, 42, 0.85)), url('Imagenes/images/visitas.jpg.jfif'); background-size: cover; background-position: center; color: white;">
-                    <div class="glass-card-icon" style="background-color: #E65C00; width: 54px; height: 54px; display: inline-flex; align-items: center; justify-content: center; border-radius: 12px; margin-bottom: 15px;">
-                        <img src="Imagenes/images/person-raised-hand.svg" alt="Visita" class="card-svg-icon" style="width: 26px; height: 26px; filter: brightness(0) invert(1);">
-                    </div>
-                    <div class="glass-card-tag" style="color: #60A5FA;">B2B · B2C</div>
-                    <h4 class="glass-card-title font-weight-bold text-white">Visitas Presenciales</h4>
-                    <p class="glass-card-text text-light">Soporte técnico in situ en tu oficina o domicilio. Resolvemos problemas complejos que requieren presencia física, con atención rápida.</p>
-                    <div class="glass-card-footer border-top border-secondary pt-3 mt-auto">
-                        <span class="glass-card-link text-info font-weight-bold">HAZ CLIC AQUÍ <i class="fa fa-hand-pointer-o ml-1"></i></span>
-                    </div>
-                </div>
-                <div class="flip-card-back" style="background-image: url('Imagenes/images/visitas.jpg.jfif'); background-size: cover; background-position: center; border-radius: 16px;"></div>
-            </div>
-        </a>
-    </div>
-
-    <!-- 5 · Mantenimiento de Servidores -->
-    <div class="col-lg-4 col-md-6 mb-4 svc-item" data-cat="b2b">
-        <a href="servidores.html" class="flip-card-wrapper reveal text-decoration-none d-block" style="cursor: pointer; animation-delay:0.2s">
-            <div class="flip-card-inner">
-                <div class="flip-card-front glass-card" style="background-image: linear-gradient(rgba(15, 23, 42, 0.75), rgba(15, 23, 42, 0.85)), url('Imagenes/images/servidores.jpg.jfif'); background-size: cover; background-position: center; color: white;">
-                    <div class="glass-card-icon" style="background-color: #E65C00; width: 54px; height: 54px; display: inline-flex; align-items: center; justify-content: center; border-radius: 12px; margin-bottom: 15px;">
-                        <img src="Imagenes/images/hdd-rack.svg" alt="Servidores" class="card-svg-icon" style="width: 26px; height: 26px; filter: brightness(0) invert(1);">
-                    </div>
-                    <div class="glass-card-tag" style="color: #60A5FA;">B2B</div>
-                    <h4 class="glass-card-title font-weight-bold text-white">Mantenimiento de Servidores</h4>
-                    <p class="glass-card-text text-light">Optimización preventiva y correctiva de infraestructura crítica. Monitoreo, actualizaciones y gestión de backups para garantizar disponibilidad 24/7.</p>
-                    <div class="glass-card-footer border-top border-secondary pt-3 mt-auto">
-                        <span class="glass-card-link text-info font-weight-bold">HAZ CLIC AQUÍ <i class="fa fa-hand-pointer-o ml-1"></i></span>
-                    </div>
-                </div>
-                <div class="flip-card-back" style="background-image: url('Imagenes/images/servidores.jpg.jfif'); background-size: cover; background-position: center; border-radius: 16px;"></div>
-            </div>
-        </a>
-    </div>
-
-   <!-- 6 · Páginas Web -->
-<div class="col-lg-4 col-md-6 mb-4 svc-item" data-cat="b2b">
-    <a href="disenio-web.html" class="flip-card-wrapper reveal text-decoration-none d-block" style="cursor: pointer; animation-delay:0.25s">
-        <div class="flip-card-inner">
-            <!-- Recuerda cambiar 'intune.jpg.jfif' por una imagen de diseño web -->
-            <div class="flip-card-front glass-card" style="background-image: linear-gradient(rgba(15, 23, 42, 0.75), rgba(15, 23, 42, 0.85)), url('Soportec-Imagenes/Desarrollador.jpg'); background-size: cover; background-position: center; color: white;">
-                <div class="glass-card-icon" style="background-color: #E65C00; width: 54px; height: 54px; display: inline-flex; align-items: center; justify-content: center; border-radius: 12px; margin-bottom: 15px;">
-                    <i class="fa fa-globe" style="color: #ffffff; font-size: 26px;"></i>
-                </div>
-                <div class="glass-card-tag" style="color: #60A5FA;">B2B</div>
-                <h4 class="glass-card-title font-weight-bold text-white">Diseño de Páginas Web</h4>
-                
-                <p class="glass-card-text text-light">
-                    Desarrollo de <strong class="text-white">sitios web a medida</strong>, responsivos y optimizados. Diseño de interfaces modernas e interactivas para impulsar la presencia digital de tu negocio.
-                </p>
-
-                <div class="glass-card-footer border-top border-secondary pt-3 mt-auto">
-                    <span class="glass-card-link text-info font-weight-bold">HAZ CLIC AQUÍ <i class="fa fa-hand-pointer-o ml-1"></i></span>
-                </div>
-            </div>
-            <div class="flip-card-back" style="background-image: url('Soportec-Imagenes/Desarrollador.jpg'); background-size: cover; background-position: center; border-radius: 16px;"></div>
-        </div>
-    </a>
-</div>
-
-    <!-- 7 · Redes y Conectividad -->
-<div class="col-lg-4 col-md-6 mb-4 svc-item" data-cat="b2b b2c">
-    <a href="redes-conectividad.html" class="flip-card-wrapper reveal text-decoration-none d-block" style="cursor: pointer; animation-delay:0.3s">
-        <div class="flip-card-inner">
-            <div class="flip-card-front glass-card" style="background-image: linear-gradient(rgba(15, 23, 42, 0.75), rgba(15, 23, 42, 0.85)), url('Imagenes/images/redes.jpg.jfif'); background-size: cover; background-position: center; color: white;">
-                <div class="glass-card-icon" style="background-color: #E65C00; width: 54px; height: 54px; display: inline-flex; align-items: center; justify-content: center; border-radius: 12px; margin-bottom: 15px;">
-                    <i class="fa fa-wifi" style="color: #ffffff; font-size: 26px;"></i>
-                </div>
-                <div class="glass-card-tag" style="color: #60A5FA;">B2B · B2C</div>
-                <h4 class="glass-card-title font-weight-bold text-white">Redes y Conectividad</h4>
-                
-                <!-- Añadimos class="text-white" en el strong -->
-                <p class="glass-card-text text-light">
-                    Instalación y configuración de Switches y Access Points de <strong class="text-white">Cisco, Aruba y Huawei</strong>. Redes WiFi de alta densidad, VLANs y segmentación de red corporativa.
-                </p>
-
-                <div class="glass-card-footer border-top border-secondary pt-3 mt-auto">
-                    <span class="glass-card-link text-info font-weight-bold">HAZ CLIC AQUÍ <i class="fa fa-hand-pointer-o ml-1"></i></span>
-                </div>
-            </div>
-            <div class="flip-card-back" style="background-image: url('Imagenes/images/redes.jpg.jfif'); background-size: cover; background-position: center; border-radius: 16px;"></div>
-        </div>
-    </a>
-</div>
-
-    <!-- 8 · Suministro de Accesorios -->
-    <div class="col-lg-4 col-md-6 mb-4 svc-item" data-cat="b2b b2c">
-        <a href="suministro-accesorios.html" class="flip-card-wrapper reveal text-decoration-none d-block" style="cursor: pointer; animation-delay:0.35s">
-            <div class="flip-card-inner">
-                <div class="flip-card-front glass-card" style="background-image: linear-gradient(rgba(15, 23, 42, 0.88), rgba(15, 23, 42, 0.95)), url('Imagenes/images/accesorios.jpg.jfif'); background-size: cover; background-position: center; color: white;">
-                    <div class="glass-card-icon" style="background-color: #E65C00; width: 54px; height: 54px; display: inline-flex; align-items: center; justify-content: center; border-radius: 12px; margin-bottom: 15px;">
-                        <i class="fa fa-shopping-cart" style="color: #ffffff; font-size: 26px;"></i>
-                    </div>
-                    <div class="glass-card-tag" style="color: #60A5FA;">B2B · B2C</div>
-                    <h4 class="glass-card-title font-weight-bold text-white">Suministro de Accesorios</h4>
-                    <p class="glass-card-text text-light">Venta y provisión de periféricos, hardware tecnológico y consumibles. Asesoría personalizada para elegir los equipos que mejor se adaptan a tu presupuesto y necesidades.</p>
-                    <div class="glass-card-footer border-top border-secondary pt-3 mt-auto">
-                        <span class="glass-card-link text-info font-weight-bold">HAZ CLIC AQUÍ <i class="fa fa-hand-pointer-o ml-1"></i></span>
-                    </div>
-                </div>
-                <div class="flip-card-back" style="background-image: url('Imagenes/images/accesorios.jpg.jfif'); background-size: cover; background-position: center; border-radius: 16px;"></div>
-            </div>
-        </a>
-    </div>
-    <!-- 9 · Formateo y Preparación -->
-         <div class="col-lg-4 col-md-6 mb-4 svc-item" data-cat="b2b">
-    <a href="formateo-equipos.html" class="flip-card-wrapper reveal text-decoration-none d-block" style="cursor: pointer; animation-delay:0.2s">
-        <div class="flip-card-inner">
-            <div class="flip-card-front glass-card" style="background-image: linear-gradient(rgba(15, 23, 42, 0.75), rgba(15, 23, 42, 0.85)), url('Imagenes/images/formateo.jpg.jfif'); background-size: cover; background-position: center; color: white;">
-                
-                <!-- ÍCONO CON RECUADRO NARANJA Y LAPTOP BLANCA -->
-                <div class="glass-card-icon" style="background-color: #E65C00; width: 54px; height: 54px; display: inline-flex; align-items: center; justify-content: center; border-radius: 12px; margin-bottom: 15px;">
-                    <i class="fa fa-laptop" style="color: #ffffff; font-size: 26px;"></i>
-                </div>
-                
-                <div class="glass-card-tag" style="color: #60A5FA;">B2B · B2C</div>
-                <h4 class="glass-card-title font-weight-bold text-white">Formateo y Preparación</h4>
-                <p class="glass-card-text text-light">Restauración total y configuración a medida. Incluye instalación limpia del sistema operativo, respaldo de datos (backup), actualización de drivers y software esencial.</p>
-                <div class="glass-card-footer border-top border-secondary pt-3 mt-auto">
-                    <span class="glass-card-link text-info font-weight-bold">HAZ CLIC AQUÍ <i class="fa fa-hand-pointer-o ml-1"></i></span>
-                </div>
-            </div>
-            <div class="flip-card-back" style="background-image: url('Imagenes/images/formateo.jpg.jfif'); background-size: cover; background-position: center; border-radius: 16px;"></div>
-        </div>
-    </a>
-</div>
-</div><!-- /row -->
-
-        </div><!-- /row -->
+        </div><!-- /pasarela-carousel -->
     </div>
 </section>
+
 
 <!-- ============================================================
      POR QUÉ ELEGIRNOS
@@ -937,7 +818,90 @@ function googleTranslateElementInit() {
     }
 }
 </script>
+<script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit" async></script> 
 <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit" async></script>
 
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+    const track = document.getElementById('pasarelaTrack');
+    const viewport = document.getElementById('pasarelaViewport');
+    const prevBtn = document.getElementById('pasarelaPrev');
+    const nextBtn = document.getElementById('pasarelaNext');
+    const progressFill = document.getElementById('pasarelaProgressFill');
+    const tabs = document.querySelectorAll('.svc-tab');
+
+    if (!track || !viewport) return;
+
+    let currentIndex = 0;
+
+    function getVisibleSlides() {
+        return Array.from(track.querySelectorAll('.pasarela-slide'))
+            .filter(slide => slide.style.display !== 'none');
+    }
+
+    function getSlidesPerView() {
+        if (window.innerWidth <= 575) return 1;
+        if (window.innerWidth <= 991) return 2;
+        if (window.innerWidth <= 1199) return 3;
+        return 4;
+    }
+
+    function updateCarousel() {
+        const slides = getVisibleSlides();
+        const perView = getSlidesPerView();
+        const maxIndex = Math.max(0, slides.length - perView);
+
+        if (currentIndex > maxIndex) currentIndex = maxIndex;
+        if (currentIndex < 0) currentIndex = 0;
+
+        if (slides.length > 0) {
+            const gap = 20;
+            const slideWidth = slides[0].getBoundingClientRect().width + gap;
+            track.style.transform = `translateX(-${currentIndex * slideWidth}px)`;
+        }
+
+        prevBtn.disabled = currentIndex === 0;
+        nextBtn.disabled = currentIndex === maxIndex;
+
+        if (progressFill) {
+            const totalSteps = maxIndex + 1;
+            const pct = totalSteps <= 1 ? 100 : ((currentIndex + 1) / totalSteps) * 100;
+            progressFill.style.width = `${pct}%`;
+        }
+    }
+
+    prevBtn.addEventListener('click', () => {
+        currentIndex--;
+        updateCarousel();
+    });
+
+    nextBtn.addEventListener('click', () => {
+        currentIndex++;
+        updateCarousel();
+    });
+
+    tabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+            tabs.forEach(t => t.classList.remove('active'));
+            tab.classList.add('active');
+            const filter = tab.dataset.filter;
+
+            track.querySelectorAll('.pasarela-slide').forEach(slide => {
+                const cats = slide.dataset.cat || '';
+                slide.style.display = (filter === 'all' || cats.includes(filter)) ? '' : 'none';
+            });
+
+            currentIndex = 0;
+            updateCarousel();
+        });
+    });
+
+    window.addEventListener('resize', updateCarousel);
+    updateCarousel();
+});
+</script>
+
+</body>
+</html>
 </body>
 </html>

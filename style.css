@@ -3360,3 +3360,320 @@ textarea.input-tech { resize: vertical; min-height: 100px; }
     }
 }
 
+
+/* ================================================================
+   HERO CAROUSEL COMO FONDO COMPLETO DETRÁS DEL TEXTO
+   ================================================================ */
+.hero-banner-wrap.hero-banner-bg {
+    position: absolute !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border-radius: 0 !important;
+    z-index: 1;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+.hero-banner-bg .carousel,
+.hero-banner-bg .carousel-inner,
+.hero-banner-bg .carousel-item {
+    height: 100% !important;
+    min-height: 100% !important;
+}
+
+.hero-banner-bg .hero-banner-img {
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    min-height: 100% !important;
+    max-height: none !important;
+    object-fit: cover !important;
+    border-radius: 0 !important;
+    display: block;
+}
+
+.hero-banner-bg .hero-banner-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        180deg,
+        rgba(8, 18, 36, 0.78) 0%,
+        rgba(8, 18, 36, 0.68) 50%,
+        rgba(8, 18, 36, 0.86) 100%
+    );
+    border-radius: 0;
+}
+
+.hero-section .hero-content {
+    position: relative;
+    z-index: 3;
+}
+
+@media (max-width: 767px) {
+    .hero-chip {
+        display: none !important;
+    }
+
+    .hero-section {
+        min-height: auto !important;
+        padding: 84px 0 40px !important;
+    }
+
+    .hero-title {
+        font-size: 1.75rem !important;
+        line-height: 1.2 !important;
+        margin-bottom: 12px !important;
+    }
+
+    .hero-subtitle {
+        font-size: 0.88rem !important;
+        margin-bottom: 20px !important;
+    }
+
+    .hero-banner-wrap.hero-banner-bg {
+        height: 510px !important;
+        bottom: auto !important;
+    }
+
+    .hero-banner-bg .hero-banner-img {
+        object-fit: cover !important;
+        object-position: center 20% !important;
+        height: 100% !important;
+        min-height: 100% !important;
+        top: 0 !important;
+        transform: none !important;
+    }
+
+    .hero-banner-bg .hero-banner-overlay {
+        background: linear-gradient(
+            180deg,
+            rgba(8, 18, 36, 0.35) 0%,
+            rgba(8, 18, 36, 0.80) 75%,
+            #081224 100%
+        ) !important;
+    }
+}
+/* ================================================================
+   CARRUSEL PASARELA DE SERVICIOS (Estilo SOportec - Imagen)
+================================================================ */
+.pasarela-carousel {
+    position: relative;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.pasarela-viewport {
+    overflow: hidden;
+    width: 100%;
+    padding: 8px 0 24px;
+}
+
+.pasarela-track {
+    display: flex;
+    gap: 20px;
+    transition: transform 0.45s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    will-change: transform;
+}
+
+/* Cada slide (4 visibles en escritorio, 2 en tablet, 1 en móvil) */
+.pasarela-slide {
+    flex: 0 0 calc((100% - 60px) / 4);
+    min-width: 0;
+}
+
+@media (max-width: 1199px) {
+    .pasarela-slide {
+        flex: 0 0 calc((100% - 40px) / 3);
+    }
+}
+
+@media (max-width: 991px) {
+    .pasarela-slide {
+        flex: 0 0 calc((100% - 20px) / 2);
+    }
+}
+
+@media (max-width: 575px) {
+    .pasarela-slide {
+        flex: 0 0 85%;
+    }
+}
+
+/* Tarjeta vertical idéntica al diseño */
+.pasarela-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    height: 360px;
+    border-radius: 4px;
+    overflow: hidden;
+    background-size: cover;
+    background-position: center;
+    background-color: #0d2137;
+    text-decoration: none !important;
+    box-shadow: 0 6px 20px rgba(13, 33, 55, 0.14);
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.pasarela-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 32px rgba(13, 33, 55, 0.25);
+}
+
+/* Degradado azul marino inferior para máxima legibilidad */
+.pasarela-card-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        180deg,
+        rgba(13, 33, 55, 0.08) 0%,
+        rgba(13, 33, 55, 0.28) 45%,
+        rgba(10, 29, 64, 0.90) 78%,
+        rgba(7, 22, 52, 0.98) 100%
+    );
+    z-index: 1;
+    transition: opacity 0.35s ease;
+}
+
+.pasarela-card:hover .pasarela-card-overlay {
+    background: linear-gradient(
+        180deg,
+        rgba(13, 33, 55, 0.18) 0%,
+        rgba(10, 29, 64, 0.85) 55%,
+        rgba(7, 22, 52, 0.98) 100%
+    );
+}
+
+/* Marca "SOportec" en la esquina superior derecha */
+.pasarela-card::after {
+    content: "SOportec";
+    position: absolute;
+    top: 14px;
+    right: 16px;
+    z-index: 3;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #0d2137;
+    background: rgba(255, 255, 255, 0.82);
+    padding: 2px 8px;
+    border-radius: 3px;
+    letter-spacing: 0.02em;
+    backdrop-filter: blur(4px);
+}
+
+/* Ocultamos el ícono circular para mantener la limpieza del diseño */
+.pasarela-card-icon,
+.pasarela-card-tag {
+    display: none;
+}
+
+/* Contenido inferior */
+.pasarela-card-body {
+    position: relative;
+    z-index: 2;
+    padding: 22px 20px 24px;
+    color: #ffffff;
+}
+
+.pasarela-card-title {
+    font-family: 'Inter', sans-serif;
+    font-size: 1.12rem;
+    font-weight: 700;
+    line-height: 1.25;
+    color: #ffffff;
+    margin: 0 0 12px 0;
+}
+
+/* Línea roja/naranja debajo del título */
+.pasarela-card-accent {
+    display: block;
+    width: 36px;
+    height: 3px;
+    background: #d9261c;
+    border-radius: 2px;
+    transition: width 0.35s ease;
+}
+
+.pasarela-card:hover .pasarela-card-accent {
+    width: 56px;
+}
+
+/* Descripción: oculta en reposo (igual que la foto) y aparece al pasar el mouse */
+.pasarela-card-desc {
+    font-size: 0.82rem;
+    line-height: 1.5;
+    color: rgba(255, 255, 255, 0.88);
+    margin: 0;
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    transition: max-height 0.35s ease, opacity 0.35s ease, margin-top 0.35s ease;
+}
+
+.pasarela-card:hover .pasarela-card-desc {
+    max-height: 120px;
+    opacity: 1;
+    margin-top: 12px;
+}
+
+/* ── Controles inferiores: Barra de progreso + flechas triangulares ── */
+.pasarela-controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    margin-top: 12px;
+}
+
+.pasarela-progress {
+    position: relative;
+    width: min(460px, 65vw);
+    height: 4px;
+    background: #b8c2d1;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.pasarela-progress-fill {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    background: #d9261c;
+    border-radius: 4px;
+    transition: width 0.4s ease, transform 0.4s ease;
+}
+
+/* Flechas triangulares minimalistas a la derecha */
+.pasarela-arrow {
+    width: 28px;
+    height: 28px;
+    border: none;
+    background: transparent;
+    color: #1f2937;
+    font-size: 1rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    padding: 0;
+    transition: color 0.25s ease, transform 0.25s ease;
+}
+
+.pasarela-arrow:hover {
+    color: #d9261c;
+    transform: scale(1.15);
+}
+
+.pasarela-arrow:disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+}
