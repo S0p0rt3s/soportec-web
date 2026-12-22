@@ -3506,19 +3506,22 @@ textarea.input-tech { resize: vertical; min-height: 100px; }
 }
 
 /* Tarjeta vertical idéntica al diseño */
+/* Tarjeta con proporción casi cuadrada (igual a tu referencia) */
+/* Tarjeta con el tamaño exacto de tu referencia */
 .pasarela-card {
     position: relative;
     display: flex;
     flex-direction: column;
     justify-content: flex-end;
-    height: 360px;
-    border-radius: 4px;
+    width: 100%;
+    height: 345px;            /* Altura exacta de tu imagen de referencia */
+    border-radius: 0;         /* Esquinas rectas */
     overflow: hidden;
     background-size: cover;
     background-position: center;
     background-color: #0d2137;
     text-decoration: none !important;
-    box-shadow: 0 6px 20px rgba(13, 33, 55, 0.14);
+    box-shadow: 0 4px 16px rgba(13, 33, 55, 0.14);
     transition: transform 0.35s ease, box-shadow 0.35s ease;
 }
 
@@ -3549,24 +3552,6 @@ textarea.input-tech { resize: vertical; min-height: 100px; }
         rgba(10, 29, 64, 0.85) 55%,
         rgba(7, 22, 52, 0.98) 100%
     );
-}
-
-/* Marca "SOportec" en la esquina superior derecha */
-.pasarela-card::after {
-    content: "SOportec";
-    position: absolute;
-    top: 14px;
-    right: 16px;
-    z-index: 3;
-    font-family: 'Inter', sans-serif;
-    font-size: 0.85rem;
-    font-weight: 700;
-    color: #0d2137;
-    background: rgba(255, 255, 255, 0.82);
-    padding: 2px 8px;
-    border-radius: 3px;
-    letter-spacing: 0.02em;
-    backdrop-filter: blur(4px);
 }
 
 /* Ocultamos el ícono circular para mantener la limpieza del diseño */
@@ -3676,4 +3661,150 @@ textarea.input-tech { resize: vertical; min-height: 100px; }
 .pasarela-arrow:disabled {
     opacity: 0.35;
     cursor: not-allowed;
+}
+
+/* ================================================================
+   SECCIÓN TESTIMONIO / LIDERAZGO SOPORTEC
+================================================================ */
+.leader-quote-section {
+    position: relative;
+    background: #f4f7fb;
+    padding-top: 70px; /* Espacio superior para que sobresalga la cabeza del personaje */
+    overflow: hidden;
+}
+
+.leader-quote-banner {
+    background: #0a2240;
+    position: relative;
+    color: #ffffff;
+}
+
+/* Columna de la imagen */
+.leader-quote-img-col {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+
+.leader-quote-img {
+    max-width: 100%;
+    height: auto;
+    max-height: 390px;
+    margin-top: -70px; /* Hace que el personaje sobresalga por arriba del fondo azul */
+    object-fit: contain;
+    display: block;
+    filter: drop-shadow(0 10px 24px rgba(0, 0, 0, 0.35));
+}
+
+/* Columna del texto */
+.leader-quote-text-col {
+    display: flex;
+    align-items: center;
+    padding: 55px 25px;
+}
+
+.leader-quote-box {
+    position: relative;
+    padding: 0 36px;
+}
+
+.leader-quote-text {
+    font-family: var(--font-body);
+    font-size: clamp(1rem, 1.35vw, 1.18rem);
+    font-weight: 500;
+    line-height: 1.75;
+    color: #ffffff;
+    margin-bottom: 24px;
+    position: relative;
+    z-index: 2;
+}
+
+/* Comillas gigantes translúcidas */
+.leader-quote-mark {
+    position: absolute;
+    font-family: Georgia, serif;
+    font-size: 7rem;
+    line-height: 1;
+    color: rgba(255, 255, 255, 0.14);
+    pointer-events: none;
+    user-select: none;
+    z-index: 1;
+}
+
+.leader-quote-open {
+    top: -38px;
+    left: -10px;
+}
+
+.leader-quote-close {
+    bottom: 28px;
+    right: 0;
+}
+
+.leader-quote-author strong {
+    display: block;
+    font-size: 0.98rem;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 2px;
+}
+
+.leader-quote-author span {
+    display: block;
+    font-size: 0.85rem;
+    color: rgba(255, 255, 255, 0.72);
+}
+
+/* Barra inferior de 2 tonos de azul */
+.leader-quote-bottom-bar {
+    display: flex;
+    width: 100%;
+    height: 22px;
+}
+
+.leader-quote-bottom-bar .bar-left {
+    width: 48%;
+    background: #3a7bd5;
+}
+
+.leader-quote-bottom-bar .bar-right {
+    width: 52%;
+    background: #14366b;
+}
+
+/* Ajustes para móvil */
+@media (max-width: 767px) {
+    .leader-quote-section {
+        padding-top: 50px;
+    }
+
+    .leader-quote-img {
+        max-height: 270px;
+        margin-top: -50px;
+    }
+
+    .leader-quote-text-col {
+        padding: 28px 16px 40px;
+    }
+
+    .leader-quote-box {
+        padding: 0 12px;
+        text-align: center;
+    }
+
+    .leader-quote-open {
+        top: -28px;
+        left: -6px;
+        font-size: 4.5rem;
+    }
+
+    .leader-quote-close {
+        display: none;
+    }
+
+    .leader-quote-bottom-bar {
+        height: 14px;
+    }
 }
