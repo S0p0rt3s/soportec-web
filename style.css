@@ -3569,10 +3569,11 @@ textarea.input-tech { resize: vertical; min-height: 100px; }
 }
 
 .pasarela-card-title {
-    font-family: 'Inter', sans-serif;
-    font-size: 1.12rem;
+    font-family: var(--font-display); /* Orbitron */
+    font-size: 0.98rem;
     font-weight: 700;
-    line-height: 1.25;
+    line-height: 1.3;
+    letter-spacing: 0.03em;
     color: #ffffff;
     margin: 0 0 12px 0;
 }
