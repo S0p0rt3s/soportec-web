@@ -36,7 +36,7 @@
     <!-- Font Awesome 4 -->
     <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
     <!-- Estilos propios (con versionado para forzar actualizacion en moviles) -->
-    <link rel="stylesheet" href="style.css?v=11">
+    <link rel="stylesheet" href="style.css?v=14">
     <!-- Leaflet CSS (Mapa interactivo gratis, sin API Key) -->
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
     
@@ -77,8 +77,9 @@
                     <a href="#cotizar" class="btn-nav-cta">Solicitar Asistencia</a>
                 </li>
                 <li class="nav-item ml-2 d-flex align-items-center">
-                    <button id="langToggle" onclick="toggleLang()" class="lang-btn">
-                        <span id="langFlag">🇺🇸</span> <span id="langLabel">EN</span>
+                    <button id="langToggle" onclick="toggleLang()" class="lang-btn" title="Cambiar idioma">
+                        <i class="fa fa-globe" aria-hidden="true"></i>
+                        <span id="langLabel">ES</span>
                     </button>
                 </li>
             </ul>
@@ -895,8 +896,6 @@ function googleTranslateElementInit() {
 }
 </script>
 <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit" async></script> 
-<script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit" async></script>
-
 <script>
 document.addEventListener('DOMContentLoaded', function () {
     const track = document.getElementById('pasarelaTrack');
