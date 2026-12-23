@@ -972,8 +972,31 @@ document.addEventListener('DOMContentLoaded', function () {
     });
 
     window.addEventListener('resize', updateCarousel);
-    updateCarousel();
+    updateCarousel(); 
+    
+    // ── Soporte táctil (deslizar con el dedo en celulares) ──
+    let touchStartX = 0;
+    let touchEndX = 0;
+
+    viewport.addEventListener('touchstart', (e) => {
+        touchStartX = e.changedTouches[0].screenX;
+    }, { passive: true });
+
+    viewport.addEventListener('touchend', (e) => {
+        touchEndX = e.changedTouches[0].screenX;
+        const diff = touchStartX - touchEndX;
+
+        if (Math.abs(diff) > 40) {
+            if (diff > 0) {
+                currentIndex++;
+            } else {
+                currentIndex--;
+            }
+            updateCarousel();
+        }
+    }, { passive: true });
 });
+</script>
 </script>
 
 <!-- <<< PEGA EL SCRIPT DEL PRELOADER AQUÍ >>> -->

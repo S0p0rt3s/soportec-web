@@ -3495,6 +3495,7 @@ textarea.input-tech { resize: vertical; min-height: 100px; }
     overflow: hidden;
     width: 100%;
     padding: 8px 0 24px;
+    touch-action: pan-y; /* Permite scroll vertical y swipe horizontal fluido */
 }
 
 .pasarela-track {
