@@ -19,7 +19,12 @@
     <meta name="twitter:title" content="SOportec — Soluciones TI Integrales">
     <meta name="twitter:description" content="Soporte técnico profesional, cableado estructurado, redes y más para empresas y hogares en Lima.">
     <meta name="twitter:image" content="https://soportecti.com/Imagenes/images/Soportec-Oficial.jpeg?v=1">
+
     <title>SOportec — IT Support & Tecnología</title>
+    <!-- Favicon (Ícono en la pestaña del navegador) -->
+    <link rel="icon" type="image/png" href="Imagenes/images/favicon-soportec.png?v=1">
+    <link rel="shortcut icon" type="image/png" href="Imagenes/images/favicon-soportec.png?v=1">
+    <link rel="apple-touch-icon" href="Imagenes/images/favicon-soportec.png?v=1">
 
     <!-- Fuentes -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -32,7 +37,9 @@
     <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
     <!-- Estilos propios (con versionado para forzar actualizacion en moviles) -->
     <link rel="stylesheet" href="style.css?v=11">
-
+    <!-- Leaflet CSS (Mapa interactivo gratis, sin API Key) -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    
     <!-- jQuery + Bootstrap JS -->
     <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
     <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.2.1/js/bootstrap.min.js"></script>
@@ -551,6 +558,9 @@
 <!-- ============================================================
      ZONAS DE COBERTURA
 ============================================================ -->
+<!-- ============================================================
+     ZONAS DE COBERTURA
+============================================================ -->
 <section class="zones-section">
     <div class="container">
         <div class="row justify-content-center text-center mb-5">
@@ -564,70 +574,72 @@
             </div>
         </div>
 
-        <div class="row">
-            <!-- Lima Presencial -->
-            <div class="col-lg-6 mb-4">
-                <div class="zone-block reveal">
-                    <div class="zone-block-header">
-                        <div class="zone-block-icon"><i class="fa fa-map-marker"></i></div>
-                        <div>
-                            <h4 class="zone-block-title">Visitas Presenciales — Lima</h4>
-                            <p class="zone-block-sub">Técnicos disponibles el mismo día</p>
-                        </div>
-                    </div>
-                    <div class="zone-tags">
-                        <span class="zone-tag"><i class="fa fa-map-marker"></i> Santiago de Surco</span>
-                        <span class="zone-tag"><i class="fa fa-map-marker"></i> Miraflores</span>
-                        <span class="zone-tag"><i class="fa fa-map-marker"></i> San Isidro</span>
-                        <span class="zone-tag"><i class="fa fa-map-marker"></i> Barranco</span>
-                        <span class="zone-tag"><i class="fa fa-map-marker"></i> San Luis</span>
-                        <span class="zone-tag"><i class="fa fa-map-marker"></i> La Molina</span>
-                        <span class="zone-tag"><i class="fa fa-map-marker"></i> San Borja</span>
-                        <span class="zone-tag"><i class="fa fa-map-marker"></i> Chorrillos</span>
-                        <span class="zone-tag"><i class="fa fa-map-marker"></i> Lince</span>
-                        <span class="zone-tag"><i class="fa fa-map-marker"></i> Jesús María</span>
-                        <span class="zone-tag"><i class="fa fa-map-marker"></i> Magdalena</span>
-                        <span class="zone-tag"><i class="fa fa-map-marker"></i> Pueblo Libre</span>
-                        <span class="zone-tag"><i class="fa fa-map-marker"></i> San Miguel</span>
-                        <span class="zone-tag"><i class="fa fa-map-marker"></i> Callao</span>
-                        <span class="zone-tag"><i class="fa fa-map-marker"></i> Los Olivos</span>
-                        <span class="zone-tag zone-tag-more">+ Todo Lima Metropolitana</span>
-                    </div>
+        <div class="row align-items-stretch reveal">
+            <!-- Columna Izquierda: Mapa Interactivo -->
+            <div class="col-lg-7 mb-4 mb-lg-0">
+                <div style="border-radius: 16px; overflow: hidden; box-shadow: 0 10px 30px rgba(11,23,42,0.08); border: 1px solid #e2e8f0; height: 100%; min-height: 360px;">
+                    <div id="mapa-cobertura" style="width: 100%; height: 100%; min-height: 360px;"></div>
                 </div>
             </div>
 
-            <!-- Soporte Remoto Nacional -->
-            <div class="col-lg-6 mb-4">
-                <div class="zone-block zone-block-remote reveal">
-                    <div class="zone-block-header">
-                        <div class="zone-block-icon zone-block-icon-remote"><i class="fa fa-wifi"></i></div>
-                        <div>
-                            <h4 class="zone-block-title">Soporte Remoto — Todo el Perú</h4>
-                            <p class="zone-block-sub">Conexión segura en minutos, sin importar la distancia</p>
+            <!-- Columna Derecha: Panel Único con Pestañas -->
+            <div class="col-lg-5">
+                <div class="card border-0 h-100 p-4 bg-white d-flex flex-column"
+                     style="border-radius: 16px; box-shadow: 0 10px 30px rgba(11,23,42,0.08);">
+                    
+                    <!-- Pestañas (Tabs) -->
+                    <div class="d-flex p-1 mb-4" style="background: #f1f5f9; border-radius: 10px;">
+                        <button type="button" id="tab-lima" class="zone-tab-btn active-zone-tab w-50" onclick="cambiarModoZona('lima')">
+                            <i class="fa fa-map-marker mr-1"></i> Presencial Lima
+                        </button>
+                        <button type="button" id="tab-peru" class="zone-tab-btn w-50" onclick="cambiarModoZona('peru')">
+                            <i class="fa fa-wifi mr-1"></i> Remoto Perú
+                        </button>
+                    </div>
+
+                    <!-- Panel Lima Presencial -->
+                    <div id="panel-lima" class="flex-grow-1">
+                        <h4 class="font-weight-bold mb-1" style="color: #0b172a; font-size: 1.15rem;">Visitas Presenciales</h4>
+                        <p class="text-muted small mb-3">Base en San Luis · Técnicos disponibles el mismo día</p>
+                        
+                        <div class="p-3 mb-2" style="background: #f8fafc; border-radius: 10px; border-left: 3px solid #f97316;">
+                            <strong class="d-block small" style="color: #0b172a;">Lima Moderna</strong>
+                            <span class="text-muted small">Surco, Miraflores, San Isidro, San Borja, La Molina, Barranco.</span>
+                        </div>
+                        <div class="p-3 mb-2" style="background: #f8fafc; border-radius: 10px; border-left: 3px solid #0b172a;">
+                            <strong class="d-block small" style="color: #0b172a;">Lima Centro y Oeste</strong>
+                            <span class="text-muted small">San Luis, Lince, Jesús María, Magdalena, Pueblo Libre, San Miguel.</span>
+                        </div>
+                        <div class="p-3" style="background: #f8fafc; border-radius: 10px; border-left: 3px solid #64748b;">
+                            <strong class="d-block small" style="color: #0b172a;">Norte, Sur y Callao</strong>
+                            <span class="text-muted small">Los Olivos, Chorrillos, Callao y más zonas previa coordinación.</span>
                         </div>
                     </div>
-                    <div class="zone-tags">
-                        <span class="zone-tag zone-tag-remote"><i class="fa fa-circle"></i> Lima</span>
-                        <span class="zone-tag zone-tag-remote"><i class="fa fa-circle"></i> Arequipa</span>
-                        <span class="zone-tag zone-tag-remote"><i class="fa fa-circle"></i> Trujillo</span>
-                        <span class="zone-tag zone-tag-remote"><i class="fa fa-circle"></i> Chiclayo</span>
-                        <span class="zone-tag zone-tag-remote"><i class="fa fa-circle"></i> Piura</span>
-                        <span class="zone-tag zone-tag-remote"><i class="fa fa-circle"></i> Iquitos</span>
-                        <span class="zone-tag zone-tag-remote"><i class="fa fa-circle"></i> Cusco</span>
-                        <span class="zone-tag zone-tag-remote"><i class="fa fa-circle"></i> Huancayo</span>
-                        <span class="zone-tag zone-tag-remote"><i class="fa fa-circle"></i> Tacna</span>
-                        <span class="zone-tag zone-tag-remote"><i class="fa fa-circle"></i> Ica</span>
-                        <span class="zone-tag zone-tag-remote"><i class="fa fa-circle"></i> Pucallpa</span>
-                        <span class="zone-tag zone-tag-remote"><i class="fa fa-circle"></i> Chimbote</span>
-                        <span class="zone-tag zone-tag-remote"><i class="fa fa-circle"></i> Juliaca</span>
-                        <span class="zone-tag zone-tag-remote"><i class="fa fa-circle"></i> Cajamarca</span>
-                        <span class="zone-tag zone-tag-remote"><i class="fa fa-circle"></i> Ayacucho</span>
-                        <span class="zone-tag zone-tag-more-remote">+ Cualquier ciudad con internet</span>
+
+                    <!-- Panel Remoto Todo el Perú -->
+                    <div id="panel-peru" class="flex-grow-1 d-none">
+                        <h4 class="font-weight-bold mb-1" style="color: #0b172a; font-size: 1.15rem;">Soporte Remoto Nacional</h4>
+                        <p class="text-muted small mb-3">Conexión segura en minutos, sin importar la distancia</p>
+                        
+                        <div class="p-3 mb-3 text-white" style="background: #0b172a; border-radius: 12px;">
+                            <div class="small font-weight-bold mb-2" style="color: #f97316;">Principales ciudades atendidas:</div>
+                            <p class="small mb-0" style="color: #cbd5e1; line-height: 1.6;">
+                                Lima, Arequipa, Trujillo, Chiclayo, Piura, Iquitos, Cusco, Huancayo, Tacna, Ica, Pucallpa, Chimbote, Juliaca, Cajamarca y Ayacucho.
+                            </p>
+                        </div>
+                        <div class="small text-muted">
+                            <i class="fa fa-lock text-success mr-1"></i> Acceso remoto cifrado · Sin instalar software adicional
+                        </div>
                     </div>
-                    <div class="zone-remote-note">
-                        <i class="fa fa-lock"></i>
-                        Acceso remoto seguro · Sin instalar nada adicional
-                    </div>
+
+                    <!-- Botón CTA WhatsApp dinámico -->
+                    <a id="btn-wa-cobertura"
+                       href="https://wa.me/51974985007?text=Hola%20SOportec,%20necesito%20una%20visita%20t%C3%A9cnica%20presencial%20en%20Lima."
+                       target="_blank" rel="noopener"
+                       class="btn text-white font-weight-bold w-100 mt-4 py-2"
+                       style="background: #f97316; border-radius: 10px;">
+                        <i class="fa fa-whatsapp mr-2"></i> Solicitar atención en Lima
+                    </a>
                 </div>
             </div>
         </div>
@@ -994,10 +1006,8 @@ document.addEventListener('DOMContentLoaded', function () {
     setTimeout(() => loader.classList.add('hidden'), 4000); // Respaldo de seguridad
 })();
 </script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="js/mapa-cobertura.js?v=1"></script>
+</body>
+</html>
 
-</body>
-</html>
-</body>
-</html>
-</body>
-</html>

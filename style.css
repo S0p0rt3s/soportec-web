@@ -3856,3 +3856,21 @@ textarea.input-tech { resize: vertical; min-height: 100px; }
 @keyframes loaderSpin {
     to { transform: rotate(360deg); }
 }
+/* Pestañas del mapa de cobertura */
+.zone-tab-btn {
+  border: none;
+  background: transparent;
+  color: #475569;
+  font-size: 0.85rem;
+  font-weight: 700;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.zone-tab-btn:focus { outline: none; }
+.zone-tab-btn.active-zone-tab {
+  background: #0b172a;
+  color: #ffffff;
+  box-shadow: 0 2px 8px rgba(11, 23, 42, 0.2);
+}
