@@ -1297,6 +1297,7 @@ a   { text-decoration: none; transition: var(--transition); }
 .why-badge-2 { bottom: 24px; left: -20px; }
 
 /* Contadores */
+/* Contadores parejos en una sola línea visual */
 .why-counters {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -1306,15 +1307,50 @@ a   { text-decoration: none; transition: var(--transition); }
     overflow: hidden;
     margin-top: 24px;
     border: 1px solid var(--border);
+    align-items: stretch;
 }
 
 .why-counter {
     background: #fff;
-    padding: 20px 16px;
+    padding: 20px 10px;
     text-align: center;
     display: flex;
     flex-direction: column;
-    align-items: center;
+    justify-content: flex-start !important;
+    align-items: center !important;
+}
+
+.counter-value {
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+    line-height: 1;
+}
+
+.why-counter .counter-label {
+    margin-top: 8px;
+    min-height: 30px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+/* Alinear verticalmente la columna derecha con el centro de la imagen */
+.why-section .row.align-items-center {
+    align-items: center !important;
+}
+
+.why-section .col-lg-7 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+
+@media (min-width: 992px) {
+    .why-section .col-lg-7 {
+        padding-bottom: 120px !important;
+    }
 }
 
 .counter-num {
@@ -1343,9 +1379,163 @@ a   { text-decoration: none; transition: var(--transition); }
     font-weight: 600;
 }
 
-/* Features */
-.why-features { margin-top: 32px; }
+/* Features desplegables — 4 tarjetas en fila horizontal (igual a tu referencia) */
+.why-features {
+    margin-top: 72px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    align-items: start; /* Al desplegar una tarjeta, las otras no se estiran */
+}
 
+.why-feature {
+    width: 100%;
+    min-height: 165px;
+    background: #ffffff;
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 46px 18px 32px;
+    position: relative;
+    cursor: pointer;
+    text-align: center;
+    transition: all 0.35s ease;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+@media (max-width: 991px) {
+    .why-features {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 48px 20px;
+    }
+}
+
+@media (max-width: 575px) {
+    .why-features {
+        grid-template-columns: 1fr;
+        gap: 48px;
+    }
+}
+
+.why-feature:hover {
+    border-color: rgba(232, 93, 4, 0.45);
+    box-shadow: var(--shadow-md);
+    transform: translateY(-3px);
+}
+
+/* Estado desplegado (activo) — se expande en el mismo lugar */
+.why-feature.active {
+    background: #f8fbff;
+    border-color: var(--orange);
+    box-shadow: 0 12px 30px rgba(13, 33, 55, 0.14);
+    padding-bottom: 36px;
+}
+
+/* Cabecera vertical centrada */
+.why-feature-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Ícono flotando arriba al centro */
+.why-feature-icon {
+    position: absolute;
+    top: -28px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 58px;
+    height: 58px;
+    background: var(--orange);
+    border: 3px solid #ffffff;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 8px 18px rgba(232, 93, 4, 0.3);
+    transition: var(--transition);
+}
+
+.why-feature-icon .fa {
+    font-size: 1.4rem;
+    color: #ffffff;
+}
+
+.why-feature h5 {
+    font-family: var(--font-display); /* Orbitron */
+    font-size: 0.88rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    letter-spacing: 0.04em;
+    margin: 0;
+    line-height: 1.35;
+    text-transform: uppercase;
+}
+
+/* Botón circular con la flecha abajo */
+.why-toggle-btn {
+    position: absolute;
+    bottom: -17px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: var(--orange-light);
+    border: 2px solid #ffffff;
+    color: var(--orange);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.82rem;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(13, 33, 55, 0.16);
+    transition: all 0.3s ease;
+    outline: none !important;
+    z-index: 2;
+}
+
+.why-feature:hover .why-toggle-btn,
+.why-feature.active .why-toggle-btn {
+    background: var(--orange);
+    color: #ffffff;
+}
+
+.why-feature.active .why-toggle-btn {
+    transform: translateX(-50%) rotate(180deg);
+}
+
+/* Contenido desplegable centrado */
+.why-feature-body {
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    padding: 0 4px;
+    transition: max-height 0.4s ease, opacity 0.3s ease, margin-top 0.3s ease;
+}
+
+.why-feature.active .why-feature-body {
+    max-height: 220px;
+    opacity: 1;
+    margin-top: 14px;
+}
+
+.why-feature-body p {
+    font-size: 0.84rem;
+    color: var(--text-body);
+    line-height: 1.65;
+    margin: 0;
+}
+
+/* En celulares se centran automáticamente */
+@media (max-width: 991px) {
+    .why-features {
+        align-items: center;
+    }
+}
 .why-feature {
     display: flex;
     gap: 16px;
@@ -3897,4 +4087,23 @@ textarea.input-tech { resize: vertical; min-height: 100px; }
   background: #0b172a;
   color: #ffffff;
   box-shadow: 0 2px 8px rgba(11, 23, 42, 0.2);
+}
+
+/* Centrado perfecto en los contadores (98%, 500+, 5★) */
+.why-counter {
+    justify-content: center; /* Centra verticalmente */
+    align-items: center;     /* Centra horizontalmente */
+    text-align: center;
+    padding: 20px 12px;
+}
+
+/* Centrado del bloque de texto derecho ("¿Por qué elegir SOportec?") */
+.why-section .col-lg-7 {
+    text-align: center;
+}
+
+.why-section .col-lg-7 .section-text {
+    max-width: 580px;
+    margin-left: auto;
+    margin-right: auto;
 }

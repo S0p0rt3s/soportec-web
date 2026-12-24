@@ -22,9 +22,9 @@
 
     <title>SOportec — IT Support & Tecnología</title>
     <!-- Favicon (Ícono en la pestaña del navegador) -->
-    <link rel="icon" type="image/png" href="Imagenes/images/Favicom-logo.png?v=2">
-    <link rel="shortcut icon" type="image/png" href="Imagenes/images/Favicom-logo.png?v=2">
-    <link rel="apple-touch-icon" href="Imagenes/images/Favicom-logo.png?v=2">
+    <link rel="icon" type="image/png" href="Imagenes/images/favicon-soportec.png?v=1">
+    <link rel="shortcut icon" type="image/png" href="Imagenes/images/Favicom-logo.png">
+    <link rel="apple-touch-icon" href="Imagenes/images/favicon-soportec.png?v=1">
 
     <!-- Fuentes -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -429,8 +429,8 @@
 ============================================================ -->
 <section id="about-us" class="why-section">
     <div class="container">
+        <!-- Fila superior: Imagen (izquierda) + Título y texto (derecha) -->
         <div class="row align-items-center">
-            <!-- Columna izquierda: imagen y stats -->
             <div class="col-lg-5 mb-5 mb-lg-0">
                 <div class="why-img-wrap reveal">
                     <img src="Imagenes/images/infraestrucutra.jpg" loading="lazy" alt="Equipo SOportec" class="why-img">
@@ -446,21 +446,26 @@
                 <!-- Contador de métricas -->
                 <div class="why-counters reveal">
                     <div class="why-counter">
-                        <span class="counter-num" data-target="98">0</span><span class="counter-suffix">%</span>
+                        <div class="counter-value">
+                            <span class="counter-num" data-target="98">0</span><span class="counter-suffix">%</span>
+                        </div>
                         <span class="counter-label">Satisfacción</span>
                     </div>
                     <div class="why-counter">
-                        <span class="counter-num" data-target="500">0</span><span class="counter-suffix">+</span>
-                        <span class="counter-label">Tickets resueltos</span>
+                        <div class="counter-value">
+                            <span class="counter-num" data-target="500">0</span><span class="counter-suffix">+</span>
+                        </div>
+                        <span class="counter-label">Tickets<br>resueltos</span>
                     </div>
                     <div class="why-counter">
-                        <span class="counter-num" data-target="5">0</span><span class="counter-suffix">★</span>
+                        <div class="counter-value">
+                            <span class="counter-num" data-target="5">0</span><span class="counter-suffix">★</span>
+                        </div>
                         <span class="counter-label">Calificación</span>
                     </div>
                 </div>
             </div>
 
-            <!-- Columna derecha: texto -->
             <div class="col-lg-7 pl-lg-5">
                 <p class="section-label reveal">¿Por qué elegir SOportec?</p>
                 <h2 class="section-heading reveal">
@@ -472,40 +477,64 @@
                     Combinamos el rigor técnico de soluciones enterprise con la agilidad de un equipo
                     local que conoce tu zona, tu industria y tus necesidades.
                 </p>
+            </div>
+        </div>
 
-                <div class="why-features">
-                    <div class="why-feature reveal">
-                        <div class="why-feature-icon"><i class="fa fa-map-marker"></i></div>
-                        <div>
-                            <h5>Cobertura local garantizada</h5>
-                            <p>Atendemos en Surco, Barranco, San Isidro, Miraflores y San Luis con técnicos
-                            disponibles para visitas el mismo día.</p>
-                        </div>
-                    </div>
-                    <div class="why-feature reveal">
-                        <div class="why-feature-icon"><i class="fa fa-users"></i></div>
-                        <div>
-                            <h5>Equipo certificado y bilingüe</h5>
-                            <p>Técnicos certificados en plataformas Microsoft, Cisco y Aruba, con atención
-                            en inglés y español para empresas con presencia internacional.</p>
-                        </div>
-                    </div>
-                    <div class="why-feature reveal">
-                        <div class="why-feature-icon"><i class="fa fa-bar-chart"></i></div>
-                        <div>
-                            <h5>Visibilidad y trazabilidad total</h5>
-                            <p>Cada incidencia queda registrada, asignada y medida. Reportes mensuales
-                            para que tu gerencia tenga control total sobre el soporte TI.</p>
-                        </div>
-                    </div>
-                    <div class="why-feature reveal">
-                        <div class="why-feature-icon"><i class="fa fa-home"></i></div>
-                        <div>
-                            <h5>Servicios para empresas y hogares</h5>
-                            <p>Desde redes corporativas con múltiples sedes hasta la configuración de
-                            tu router doméstico — tenemos el plan adecuado para cada necesidad.</p>
-                        </div>
-                    </div>
+        <!-- Fila inferior a todo el ancho: 4 tarjetas horizontales (igual a tu referencia) -->
+        <div class="why-features">
+            <!-- Tarjeta 1 -->
+            <div class="why-feature reveal" onclick="toggleWhyFeature(this)">
+                <div class="why-feature-header">
+                    <div class="why-feature-icon"><i class="fa fa-map-marker"></i></div>
+                    <h5>Cobertura local garantizada</h5>
+                    <button type="button" class="why-toggle-btn" aria-label="Desplegar detalle">
+                        <i class="fa fa-chevron-down"></i>
+                    </button>
+                </div>
+                <div class="why-feature-body">
+                    <p>Atendemos en Surco, Barranco, San Isidro, Miraflores y San Luis con técnicos disponibles para visitas el mismo día.</p>
+                </div>
+            </div>
+
+            <!-- Tarjeta 2 -->
+            <div class="why-feature reveal" onclick="toggleWhyFeature(this)">
+                <div class="why-feature-header">
+                    <div class="why-feature-icon"><i class="fa fa-users"></i></div>
+                    <h5>Equipo certificado y bilingüe</h5>
+                    <button type="button" class="why-toggle-btn" aria-label="Desplegar detalle">
+                        <i class="fa fa-chevron-down"></i>
+                    </button>
+                </div>
+                <div class="why-feature-body">
+                    <p>Técnicos certificados en plataformas Microsoft, Cisco y Aruba, con atención en inglés y español para empresas con presencia internacional.</p>
+                </div>
+            </div>
+
+            <!-- Tarjeta 3 -->
+            <div class="why-feature reveal" onclick="toggleWhyFeature(this)">
+                <div class="why-feature-header">
+                    <div class="why-feature-icon"><i class="fa fa-bar-chart"></i></div>
+                    <h5>Visibilidad y trazabilidad total</h5>
+                    <button type="button" class="why-toggle-btn" aria-label="Desplegar detalle">
+                        <i class="fa fa-chevron-down"></i>
+                    </button>
+                </div>
+                <div class="why-feature-body">
+                    <p>Cada incidencia queda registrada, asignada y medida. Reportes mensuales para que tu gerencia tenga control total sobre el soporte TI.</p>
+                </div>
+            </div>
+
+            <!-- Tarjeta 4 -->
+            <div class="why-feature reveal" onclick="toggleWhyFeature(this)">
+                <div class="why-feature-header">
+                    <div class="why-feature-icon"><i class="fa fa-home"></i></div>
+                    <h5>Servicios para empresas y hogares</h5>
+                    <button type="button" class="why-toggle-btn" aria-label="Desplegar detalle">
+                        <i class="fa fa-chevron-down"></i>
+                    </button>
+                </div>
+                <div class="why-feature-body">
+                    <p>Desde redes corporativas con múltiples sedes hasta la configuración de tu router doméstico — tenemos el plan adecuado para cada necesidad.</p>
                 </div>
             </div>
         </div>
@@ -1030,6 +1059,19 @@ document.addEventListener('DOMContentLoaded', function () {
 </script>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="js/mapa-cobertura.js?v=1"></script>
+<script>
+function toggleWhyFeature(card) {
+    // Si quieres que al abrir una tarjeta se cierren las demás, deja estas 4 líneas.
+    // Si prefieres poder abrir varias al mismo tiempo, bórralas.
+    document.querySelectorAll('.why-feature').forEach(item => {
+        if (item !== card) {
+            item.classList.remove('active');
+        }
+    });
+
+    card.classList.toggle('active');
+}
+</script>
 </body>
 </html>
 
