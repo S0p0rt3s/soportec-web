@@ -4251,3 +4251,168 @@ textarea.input-tech { resize: vertical; min-height: 100px; }
     background: #e85d04 !important;
     color: #ffffff !important;
 }
+
+/* ================================================================
+   SOPORTE BILINGÜE — FOTO REAL + EFECTOS HOVER MODERNOS
+================================================================ */
+.bilingue-photo-card {
+    position: relative;
+    border-radius: 18px;
+    padding: 0;
+    overflow: hidden;
+    border: 1px solid rgba(46, 125, 209, 0.35);
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.45);
+    transition: transform 0.4s ease, box-shadow 0.4s ease, border-color 0.4s ease;
+    animation: none; /* Quita el rebote automático si prefieres un look más corporativo */
+}
+
+.bilingue-photo-card .bilingue-hero-img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: 18px;
+    transition: transform 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94), filter 0.4s ease;
+    filter: brightness(0.92) contrast(1.04);
+}
+
+/* Degradado sutil inferior */
+.bilingue-photo-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, transparent 50%, rgba(7, 23, 46, 0.85) 100%);
+    display: flex;
+    align-items: flex-end;
+    padding: 16px;
+    pointer-events: none;
+}
+
+/* Badge flotante "ES / EN · En línea" */
+.bilingue-live-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(13, 33, 55, 0.78);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    color: #ffffff;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    padding: 6px 14px;
+    border-radius: 50px;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.live-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #22c55e;
+    box-shadow: 0 0 8px #22c55e;
+    animation: chipPulse 2s ease-in-out infinite;
+}
+
+/* Efecto al pasar el cursor por la tarjeta */
+.bilingue-photo-card:hover {
+    transform: translateY(-6px);
+    border-color: #e85d04;
+    box-shadow: 0 26px 55px rgba(0, 0, 0, 0.55), 0 0 22px rgba(232, 93, 4, 0.25);
+}
+
+.bilingue-photo-card:hover .bilingue-hero-img {
+    transform: scale(1.06);
+    filter: brightness(1.02) contrast(1.06);
+}
+
+.bilingue-photo-card:hover .bilingue-live-badge {
+    transform: translateX(6px);
+    border-color: rgba(232, 93, 4, 0.7);
+}
+
+/* ================================================================
+   PASARELA DE IMÁGENES — SOPORTE BILINGÜE (FONDO COMPLETO DEL HERO)
+================================================================ */
+.bilingue-hero-bg-carousel {
+    position: absolute !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    z-index: 1;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+.bilingue-hero-bg-carousel .carousel-inner,
+.bilingue-hero-bg-carousel .carousel-item {
+    width: 100%;
+    height: 100% !important;
+    min-height: 100% !important;
+}
+
+.bilingue-hero-bg-img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 25%;
+    transform: scale(1);
+    transition: transform 7s ease;
+    filter: brightness(0.75) contrast(1.05);
+}
+
+.bilingue-hero-bg-carousel .carousel-item.active .bilingue-hero-bg-img {
+    transform: scale(1.07);
+}
+
+.bilingue-hero-bg-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(7, 23, 46, 0.90) 0%,
+        rgba(7, 23, 46, 0.72) 50%,
+        rgba(7, 23, 46, 0.58) 100%
+    );
+    z-index: 2;
+}
+
+.page-hero .container,
+.page-hero-bilingue .container {
+    position: relative;
+    z-index: 3;
+}
+
+@media (max-width: 767px) {
+    .bilingue-hero-bg-carousel,
+    .bilingue-hero-bg-carousel .carousel-inner,
+    .bilingue-hero-bg-carousel .carousel-item,
+    .bilingue-hero-bg-carousel .carousel-item.active {
+        height: 100% !important;
+        min-height: 100% !important;
+        width: 100% !important;
+    }
+
+    .bilingue-hero-bg-img {
+        width: 100% !important;
+        height: 100% !important;
+        min-height: 100% !important;
+        object-fit: cover !important;
+        object-position: center center !important;
+        transition: transform 6s ease;
+    }
+
+    .bilingue-hero-bg-carousel .carousel-item.active .bilingue-hero-bg-img {
+        transform: scale(1.03);
+    }
+
+    .bilingue-hero-bg-overlay {
+        background: linear-gradient(
+            180deg,
+            rgba(7, 23, 46, 0.72) 0%,
+            rgba(7, 23, 46, 0.82) 60%,
+            rgba(7, 23, 46, 0.92) 100%
+        );
+    }
+}
