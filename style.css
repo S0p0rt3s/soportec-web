@@ -4107,3 +4107,147 @@ textarea.input-tech { resize: vertical; min-height: 100px; }
     margin-left: auto;
     margin-right: auto;
 }
+
+/* Centrado perfecto de las tarjetas "Por qué elegirnos" en celulares */
+@media (max-width: 767px) {
+    .why-feature {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        justify-content: center !important;
+        text-align: center !important;
+    }
+
+    .why-feature-header {
+        width: 100% !important;
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        justify-content: center !important;
+        text-align: center !important;
+    }
+
+    .why-feature h5 {
+        width: 100% !important;
+        text-align: center !important;
+        margin: 0 auto !important;
+    }
+
+    .why-feature-body p {
+        text-align: center !important;
+    }
+
+    /* Contraste alto (Azul Marino) para tarjetas "Por qué elegirnos" */
+.why-feature {
+    background: #0d2137 !important;
+    border: 1.5px solid #1a4a7a !important;
+    box-shadow: 0 10px 24px rgba(13, 33, 55, 0.18) !important;
+}
+
+.why-feature h5 {
+    color: #ffffff !important;
+}
+
+.why-feature-body p {
+    color: rgba(255, 255, 255, 0.85) !important;
+}
+
+.why-feature:hover,
+.why-feature.active {
+    background: #112844 !important;
+    border-color: #e85d04 !important;
+}
+
+.why-feature-icon {
+    background: #e85d04 !important;
+    border: 3px solid #ffffff !important;
+}
+
+.why-feature-icon .fa {
+    color: #ffffff !important;
+}
+}
+/* ================================================================
+   DISEÑO MODERNO — TARJETAS "POR QUÉ ELEGIRNOS" (PC + MÓVIL)
+================================================================ */
+.why-features .why-feature {
+    background: linear-gradient(145deg, #0d2137 0%, #163a5f 100%) !important;
+    border: 1px solid rgba(46, 125, 209, 0.28) !important;
+    border-radius: 20px !important;
+    box-shadow: 0 12px 28px rgba(13, 33, 55, 0.16) !important;
+    padding: 50px 22px 34px !important;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease !important;
+    position: relative !important;
+}
+
+/* Línea superior de acento moderno (degradado azul → naranja) */
+.why-features .why-feature::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 24px;
+    right: 24px;
+    height: 3px;
+    border-radius: 0 0 6px 6px;
+    background: linear-gradient(90deg, #2e7dd1 0%, #e85d04 100%);
+    opacity: 0.7;
+    transition: opacity 0.3s ease, left 0.3s ease, right 0.3s ease;
+}
+
+.why-features .why-feature:hover,
+.why-features .why-feature.active {
+    transform: translateY(-6px) !important;
+    border-color: #e85d04 !important;
+    box-shadow: 0 18px 36px rgba(13, 33, 55, 0.26), 0 0 20px rgba(232, 93, 4, 0.18) !important;
+}
+
+.why-features .why-feature:hover::before,
+.why-features .why-feature.active::before {
+    opacity: 1;
+    left: 16px;
+    right: 16px;
+}
+
+/* Ícono flotante moderno con degradado */
+.why-features .why-feature .why-feature-icon {
+    width: 60px !important;
+    height: 60px !important;
+    background: linear-gradient(135deg, #ff7b29 0%, #e85d04 100%) !important;
+    border: 4px solid #ffffff !important;
+    border-radius: 18px !important;
+    box-shadow: 0 10px 22px rgba(232, 93, 4, 0.38) !important;
+}
+
+.why-features .why-feature .why-feature-icon .fa {
+    color: #ffffff !important;
+    font-size: 1.45rem !important;
+}
+
+/* Títulos y texto más nítidos */
+.why-features .why-feature h5 {
+    font-family: var(--font-display) !important;
+    color: #ffffff !important;
+    font-size: 0.86rem !important;
+    letter-spacing: 0.06em !important;
+    line-height: 1.4 !important;
+}
+
+.why-features .why-feature-body p {
+    color: rgba(255, 255, 255, 0.82) !important;
+    font-size: 0.85rem !important;
+    line-height: 1.7 !important;
+}
+
+/* Botón circular inferior */
+.why-features .why-feature .why-toggle-btn {
+    background: #ffffff !important;
+    color: #e85d04 !important;
+    border: 2px solid #e85d04 !important;
+    box-shadow: 0 6px 14px rgba(13, 33, 55, 0.22) !important;
+}
+
+.why-features .why-feature:hover .why-toggle-btn,
+.why-features .why-feature.active .why-toggle-btn {
+    background: #e85d04 !important;
+    color: #ffffff !important;
+}
