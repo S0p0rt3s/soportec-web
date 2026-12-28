@@ -4384,11 +4384,29 @@ textarea.input-tech { resize: vertical; min-height: 100px; }
     z-index: 3;
 }
 
+.page-hero .hero-image-wrapper,
+.page-hero-bilingue .hero-image-wrapper,
+.page-hero nav[aria-label="breadcrumb"],
+.page-hero-bilingue nav[aria-label="breadcrumb"],
+.page-hero .col-lg-5,
+.page-hero-bilingue .col-lg-5 {
+    display: none !important;
+}
+
 @media (max-width: 767px) {
     .page-hero,
     .page-hero-bilingue {
-        padding: 96px 0 36px !important;
+        padding: 310px 0 36px !important;
         background: #07172e !important;
+    }
+
+    .page-hero .page-hero-top,
+    .page-hero-bilingue .page-hero-top,
+    .page-hero .page-icon,
+    .page-hero-bilingue .page-icon,
+    .page-hero .hero-kicker,
+    .page-hero-bilingue .hero-kicker {
+        display: none !important;
     }
 
     .bilingue-hero-bg-carousel {
