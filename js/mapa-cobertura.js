@@ -4,7 +4,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
     const map = L.map('mapa-cobertura').setView([-12.075, -76.995], 11);
 
-   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+   L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
     maxZoom: 19,
     attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
 }).addTo(map);
